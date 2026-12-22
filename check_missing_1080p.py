@@ -1,0 +1,153 @@
+import concurrent.futures
+import json
+import re
+import sys
+import urllib.request
+from datetime import datetime, timezone
+
+PLAYLIST_URL = "https://raw.githubusercontent.com/vijay0157/movies-playlist/main/playlist.m3u"
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+)
+MAX_WORKERS = 12
+
+
+def fetch_text(url: str, referer: str | None = None, timeout: int = 15) -> str:
+    headers = {"User-Agent": UA}
+    if referer:
+        headers["Referer"] = referer
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", "ignore")
+
+
+def parse_1080p_entries(m3u_text: str) -> list[dict]:
+    entries = []
+    lines = [l.strip() for l in m3u_text.splitlines() if l.strip()]
+    cur_meta = None
+    for line in lines:
+        if line.startswith("#EXTINF:"):
+            cur_meta = line
+        elif line.startswith(("http://", "https://")) and cur_meta:
+            title = cur_meta.split(",", 1)[1].strip() if "," in cur_meta else "Movie"
+            logo_m = re.search(r'tvg-logo="([^"]*)"', cur_meta)
+            logo = logo_m.group(1) if logo_m else ""
+            qual_m = re.search(r'qualities="([^"]*)"', cur_meta)
+            qual_str = qual_m.group(1) if qual_m else ""
+
+            urls_1080 = []
+            if qual_str:
+                parts = qual_str.split("|")
+                for i in range(0, len(parts) - 1, 2):
+                    q_label = parts[i].strip()
+                    q_url = parts[i + 1].strip().replace("/drive/", "/cloud/")
+                    if "1080" in q_label and q_url.startswith("http"):
+                        urls_1080.append((q_label, q_url))
+
+            for q_label, q_url in urls_1080:
+                entries.append({
+                    "title": title,
+                    "quality": q_label,
+                    "cloud_url": q_url,
+                    "logo": logo,
+                })
+            cur_meta = None
+        else:
+            if not line.startswith("#"):
+                cur_meta = None
+    return entries
+
+
+def check_entry(entry: dict) -> dict | None:
+    cloud_url = entry["cloud_url"]
+    try:
+        html = fetch_text(cloud_url, timeout=15)
+    except Exception as e:
+        return {**entry, "status": f"cloud_error: {e}", "available_servers": []}
+
+    has_ff = bool(re.search(r'https?://[^"\'\s<>]*fuckingfast\.net/[^"\'\s<>]+', html, re.I))
+    if has_ff:
+        return None
+
+    has_fsl = bool(re.search(r'https?://[^"\'\s<>]*r2\.cloudflarestorage\.com[^"\'\s<>]*', html, re.I))
+    if has_fsl:
+        return None
+
+    hc_m = re.search(r'href=["\'](https?://[^"\']*hubcloud[^"\']+)["\']', html, re.I)
+    if hc_m:
+        hc_url = hc_m.group(1).replace("&amp;", "&")
+        try:
+            h1 = fetch_text(hc_url, timeout=15)
+            gm = re.search(r"var\s+url\s*=\s*['\"]([^'\"]+)['\"]", h1) or re.search(
+                r'href=["\'](https?://[^"\']*gamerxyt[^"\']+)["\']', h1, re.I
+            )
+            if gm:
+                h2 = fetch_text(gm.group(1).replace("&amp;", "&"), referer=hc_url, timeout=15)
+                if re.search(r'r2\.cloudflarestorage\.com', h2, re.I):
+                    return None
+        except Exception:
+            pass
+
+    available = []
+    if re.search(r'pixeldrain|iwebp\.store', html, re.I):
+        available.append("Pixeldrain")
+    if re.search(r'zdownload\.php', html, re.I):
+        available.append("10Gbps")
+    if re.search(r'\.r2\.dev/', html, re.I):
+        available.append("CloudDirect")
+    if re.search(r'gdflix', html, re.I):
+        available.append("GDFlix")
+    if re.search(r'gofile\.io', html, re.I):
+        available.append("GoFile")
+    if re.search(r'drivenext', html, re.I):
+        available.append("Drivenext")
+
+    return {**entry, "status": "missing_fsl_and_ff", "available_servers": available}
+
+
+def main() -> int:
+    print(f"Fetching playlist: {PLAYLIST_URL}")
+    m3u_text = fetch_text(PLAYLIST_URL, timeout=25)
+    entries = parse_1080p_entries(m3u_text)
+    print(f"Found {len(entries)} 1080p entries to check...")
+
+    missing = []
+    checked = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
+        for res in ex.map(check_entry, entries):
+            checked += 1
+            if checked % 200 == 0:
+                print(f"Progress: {checked}/{len(entries)} checked | missing={len(missing)}")
+            if res is not None:
+                missing.append(res)
+
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+
+    with open("missing_1080p.json", "w", encoding="utf-8") as jf:
+        json.dump(
+            {"updated_at": now_iso, "total_1080p_checked": len(entries), "missing_count": len(missing), "items": missing},
+            jf,
+            indent=2,
+            ensure_ascii=False,
+        )
+
+    with open("missing_1080p.txt", "w", encoding="utf-8") as tf:
+        tf.write(f"# 1080p Movies Missing Both FSL & FuckingFast ({len(missing)} / {len(entries)})\n")
+        tf.write(f"# Updated: {now_iso}\n\n")
+        for item in missing:
+            srv = ", ".join(item["available_servers"]) if item["available_servers"] else item["status"]
+            tf.write(f"{item['title']} [{item['quality']}]\n  {item['cloud_url']}  ({srv})\n")
+
+    with open("missing_1080p.m3u", "w", encoding="utf-8") as mf:
+        mf.write("#EXTM3U\n")
+        for item in missing:
+            mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" group-title="{item["quality"]}" ,{item["title"]}\n')
+            mf.write(f'{item["cloud_url"]}\n')
+
+    print(f"Done! {len(missing)} / {len(entries)} 1080p links missing both FSL and FuckingFast.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
