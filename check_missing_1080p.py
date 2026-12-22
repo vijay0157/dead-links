@@ -42,10 +42,12 @@ def parse_1080p_entries(m3u_text: str) -> list[dict]:
                 for i in range(0, len(parts) - 1, 2):
                     q_label = parts[i].strip()
                     q_url = parts[i + 1].strip().replace("/drive/", "/cloud/")
-                    if "1080" in q_label and q_url.startswith("http"):
+                    if "1080" in q_label and "filesdl.in" in q_url.lower():
                         urls_1080.append((q_label, q_url))
 
             if urls_1080:
+                # Prefer 1080p HEVC first; if not available, keep other 1080p links
+                urls_1080.sort(key=lambda x: (0 if "hevc" in x[0].lower() else 1))
                 entries.append({
                     "title": title,
                     "urls_1080": urls_1080,
@@ -155,7 +157,7 @@ def main() -> int:
     with open("missing_1080p.m3u", "w", encoding="utf-8") as mf:
         mf.write("#EXTM3U\n")
         for item in missing:
-            mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" qualities="{item["qualities"]}" ,{item["title"]}\n')
+            mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" group-title="{item["quality"]}" ,{item["title"]}\n')
             mf.write(f'{item["cloud_url"]}\n')
 
     print(f"Done! {len(missing)} / {len(entries)} 1080p links missing both FSL and FuckingFast.")
