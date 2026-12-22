@@ -45,12 +45,13 @@ def parse_1080p_entries(m3u_text: str) -> list[dict]:
                     if "1080" in q_label and q_url.startswith("http"):
                         urls_1080.append((q_label, q_url))
 
-            for q_label, q_url in urls_1080:
+            if urls_1080:
                 entries.append({
                     "title": title,
-                    "quality": q_label,
-                    "cloud_url": q_url,
+                    "urls_1080": urls_1080,
                     "logo": logo,
+                    "qualities": qual_str,
+                    "main_url": line.replace("/drive/", "/cloud/"),
                 })
             cur_meta = None
         else:
@@ -60,50 +61,62 @@ def parse_1080p_entries(m3u_text: str) -> list[dict]:
 
 
 def check_entry(entry: dict) -> dict | None:
-    cloud_url = entry["cloud_url"]
-    try:
-        html = fetch_text(cloud_url, timeout=15)
-    except Exception as e:
-        return {**entry, "status": f"cloud_error: {e}", "available_servers": []}
-
-    has_ff = bool(re.search(r'https?://[^"\'\s<>]*fuckingfast\.net/[^"\'\s<>]+', html, re.I))
-    if has_ff:
-        return None
-
-    has_fsl = bool(re.search(r'https?://[^"\'\s<>]*r2\.cloudflarestorage\.com[^"\'\s<>]*', html, re.I))
-    if has_fsl:
-        return None
-
-    hc_m = re.search(r'href=["\'](https?://[^"\']*hubcloud[^"\']+)["\']', html, re.I)
-    if hc_m:
-        hc_url = hc_m.group(1).replace("&amp;", "&")
+    live_pages = []
+    for q_label, cloud_url in entry["urls_1080"]:
         try:
-            h1 = fetch_text(hc_url, timeout=15)
-            gm = re.search(r"var\s+url\s*=\s*['\"]([^'\"]+)['\"]", h1) or re.search(
-                r'href=["\'](https?://[^"\']*gamerxyt[^"\']+)["\']', h1, re.I
-            )
-            if gm:
-                h2 = fetch_text(gm.group(1).replace("&amp;", "&"), referer=hc_url, timeout=15)
-                if re.search(r'r2\.cloudflarestorage\.com', h2, re.I):
-                    return None
+            html = fetch_text(cloud_url, timeout=15)
         except Exception:
-            pass
+            continue
 
-    available = []
-    if re.search(r'pixeldrain|iwebp\.store', html, re.I):
-        available.append("Pixeldrain")
-    if re.search(r'zdownload\.php', html, re.I):
-        available.append("10Gbps")
-    if re.search(r'\.r2\.dev/', html, re.I):
-        available.append("CloudDirect")
-    if re.search(r'gdflix', html, re.I):
-        available.append("GDFlix")
-    if re.search(r'gofile\.io', html, re.I):
-        available.append("GoFile")
-    if re.search(r'drivenext', html, re.I):
-        available.append("Drivenext")
+        if re.search(r'https?://[^"\'\s<>]*fuckingfast\.net/[^"\'\s<>]+', html, re.I):
+            return None
 
-    return {**entry, "status": "missing_fsl_and_ff", "available_servers": available}
+        if re.search(r'https?://[^"\'\s<>]*r2\.cloudflarestorage\.com[^"\'\s<>]*', html, re.I):
+            return None
+
+        hc_m = re.search(r'href=["\'](https?://[^"\']*hubcloud[^"\']+)["\']', html, re.I)
+        if hc_m:
+            hc_url = hc_m.group(1).replace("&amp;", "&")
+            try:
+                h1 = fetch_text(hc_url, timeout=15)
+                gm = re.search(r"var\s+url\s*=\s*['\"]([^'\"]+)['\"]", h1) or re.search(
+                    r'href=["\'](https?://[^"\']*gamerxyt[^"\']+)["\']', h1, re.I
+                )
+                if gm:
+                    h2 = fetch_text(gm.group(1).replace("&amp;", "&"), referer=hc_url, timeout=15)
+                    if re.search(r'r2\.cloudflarestorage\.com', h2, re.I):
+                        return None
+            except Exception:
+                pass
+
+        available = []
+        if re.search(r'pixeldrain|iwebp\.store', html, re.I):
+            available.append("Pixeldrain")
+        if re.search(r'zdownload\.php', html, re.I):
+            available.append("10Gbps")
+        if re.search(r'\.r2\.dev/', html, re.I):
+            available.append("CloudDirect")
+        if re.search(r'gdflix', html, re.I):
+            available.append("GDFlix")
+        if re.search(r'gofile\.io', html, re.I):
+            available.append("GoFile")
+        if re.search(r'drivenext', html, re.I):
+            available.append("Drivenext")
+        live_pages.append((q_label, cloud_url, available))
+
+    if not live_pages:
+        return None
+
+    best_q, best_url, best_avail = live_pages[0]
+    return {
+        "title": entry["title"],
+        "quality": best_q,
+        "cloud_url": best_url,
+        "logo": entry["logo"],
+        "qualities": entry["qualities"],
+        "status": "missing_fsl_and_ff",
+        "available_servers": best_avail,
+    }
 
 
 def main() -> int:
@@ -142,7 +155,7 @@ def main() -> int:
     with open("missing_1080p.m3u", "w", encoding="utf-8") as mf:
         mf.write("#EXTM3U\n")
         for item in missing:
-            mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" group-title="{item["quality"]}" ,{item["title"]}\n')
+            mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" qualities="{item["qualities"]}" ,{item["title"]}\n')
             mf.write(f'{item["cloud_url"]}\n')
 
     print(f"Done! {len(missing)} / {len(entries)} 1080p links missing both FSL and FuckingFast.")
