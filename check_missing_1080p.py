@@ -70,9 +70,6 @@ def check_entry(entry: dict) -> dict | None:
         except Exception:
             continue
 
-        if re.search(r'https?://[^"\'\s<>]*fuckingfast\.net/[^"\'\s<>]+', html, re.I):
-            return None
-
         if re.search(r'https?://[^"\'\s<>]*r2\.cloudflarestorage\.com[^"\'\s<>]*', html, re.I):
             return None
 
@@ -92,6 +89,8 @@ def check_entry(entry: dict) -> dict | None:
                 pass
 
         available = []
+        if re.search(r'fuckingfast\.net/', html, re.I):
+            available.append("FuckingFast")
         if re.search(r'pixeldrain|iwebp\.store', html, re.I):
             available.append("Pixeldrain")
         if re.search(r'zdownload\.php', html, re.I):
@@ -116,7 +115,7 @@ def check_entry(entry: dict) -> dict | None:
         "cloud_url": best_url,
         "logo": entry["logo"],
         "qualities": entry["qualities"],
-        "status": "missing_fsl_and_ff",
+        "status": "missing_fsl",
         "available_servers": best_avail,
     }
 
@@ -148,7 +147,7 @@ def main() -> int:
         )
 
     with open("missing_1080p.txt", "w", encoding="utf-8") as tf:
-        tf.write(f"# 1080p Movies Missing Both FSL & FuckingFast ({len(missing)} / {len(entries)})\n")
+        tf.write(f"# 1080p Movies Missing FSL Server ({len(missing)} / {len(entries)})\n")
         tf.write(f"# Updated: {now_iso}\n\n")
         for item in missing:
             srv = ", ".join(item["available_servers"]) if item["available_servers"] else item["status"]
@@ -160,7 +159,7 @@ def main() -> int:
             mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" group-title="{item["quality"]}" ,{item["title"]}\n')
             mf.write(f'{item["cloud_url"]}\n')
 
-    print(f"Done! {len(missing)} / {len(entries)} 1080p links missing both FSL and FuckingFast.")
+    print(f"Done! {len(missing)} / {len(entries)} 1080p links missing FSL Server.")
     return 0
 
 
