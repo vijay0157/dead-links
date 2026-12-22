@@ -62,6 +62,23 @@ def parse_1080p_entries(m3u_text: str) -> list[dict]:
     return entries
 
 
+def parse_size_gb(html: str) -> tuple[str, float]:
+    m = re.search(r'Size:\s*([0-9]+(?:\.[0-9]+)?)\s*(TB|GB|MB)', html, re.I) or re.search(
+        r'\(([0-9]+(?:\.[0-9]+)?)\s*(TB|GB|MB)\)', html, re.I
+    )
+    if not m:
+        return "", 0.0
+    val = float(m.group(1))
+    unit = m.group(2).upper()
+    if unit == "TB":
+        gb = val * 1024.0
+    elif unit == "MB":
+        gb = val / 1024.0
+    else:
+        gb = val
+    return f"{m.group(1)} {unit}", round(gb, 3)
+
+
 def check_entry(entry: dict) -> dict | None:
     live_pages = []
     for q_label, cloud_url in entry["urls_1080"]:
@@ -103,18 +120,21 @@ def check_entry(entry: dict) -> dict | None:
             available.append("GoFile")
         if re.search(r'drivenext', html, re.I):
             available.append("Drivenext")
-        live_pages.append((q_label, cloud_url, available))
+        size_text, size_gb = parse_size_gb(html)
+        live_pages.append((q_label, cloud_url, available, size_text, size_gb))
 
     if not live_pages:
         return None
 
-    best_q, best_url, best_avail = live_pages[0]
+    best_q, best_url, best_avail, best_size_text, best_size_gb = live_pages[0]
     return {
         "title": entry["title"],
         "quality": best_q,
         "cloud_url": best_url,
         "logo": entry["logo"],
         "qualities": entry["qualities"],
+        "size": best_size_text,
+        "size_gb": best_size_gb,
         "status": "missing_fsl",
         "available_servers": best_avail,
     }
@@ -137,10 +157,21 @@ def main() -> int:
                 missing.append(res)
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+    total_gb = round(sum(item.get("size_gb", 0.0) for item in missing), 2)
+    total_tb = round(total_gb / 1024.0, 2)
+    sized_count = sum(1 for item in missing if item.get("size_gb", 0.0) > 0)
 
     with open("missing_1080p.json", "w", encoding="utf-8") as jf:
         json.dump(
-            {"updated_at": now_iso, "total_1080p_checked": len(entries), "missing_count": len(missing), "items": missing},
+            {
+                "updated_at": now_iso,
+                "total_1080p_checked": len(entries),
+                "missing_count": len(missing),
+                "sized_count": sized_count,
+                "total_size_gb": total_gb,
+                "total_size_tb": total_tb,
+                "items": missing,
+            },
             jf,
             indent=2,
             ensure_ascii=False,
@@ -148,18 +179,21 @@ def main() -> int:
 
     with open("missing_1080p.txt", "w", encoding="utf-8") as tf:
         tf.write(f"# 1080p Movies Missing FSL Server ({len(missing)} / {len(entries)})\n")
+        tf.write(f"# Total Size ({sized_count} with size): {total_gb} GB ({total_tb} TB)\n")
         tf.write(f"# Updated: {now_iso}\n\n")
         for item in missing:
             srv = ", ".join(item["available_servers"]) if item["available_servers"] else item["status"]
-            tf.write(f"{item['title']} [{item['quality']}]\n  {item['cloud_url']}  ({srv})\n")
+            sz_part = f" | {item['size']}" if item.get("size") else ""
+            tf.write(f"{item['title']} [{item['quality']}{sz_part}]\n  {item['cloud_url']}  ({srv})\n")
 
     with open("missing_1080p.m3u", "w", encoding="utf-8") as mf:
         mf.write("#EXTM3U\n")
+        mf.write(f"# Total: {len(missing)} movies | Size: {total_gb} GB ({total_tb} TB)\n")
         for item in missing:
             mf.write(f'#EXTINF:-1 tvg-logo="{item["logo"]}" group-title="{item["quality"]}" ,{item["title"]}\n')
             mf.write(f'{item["cloud_url"]}\n')
 
-    print(f"Done! {len(missing)} / {len(entries)} 1080p links missing FSL Server.")
+    print(f"Done! {len(missing)} / {len(entries)} 1080p links missing FSL Server | Total Size: {total_gb} GB ({total_tb} TB).")
     return 0
 
 
