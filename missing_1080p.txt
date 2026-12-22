@@ -1,11 +1,9 @@
-# 1080p Movies Missing FSL Server (3281 / 4213)
-# Total Size (3091 with size): 8795.85 GB (8.59 TB)
-# Updated: 2026-12-22 05:13:18 UTC
+# 1080p Movies Missing FSL Server (3252 / 4213)
+# Total Size (3062 with size): 8731.53 GB (8.53 TB)
+# Updated: 2026-12-22 11:03:56 UTC
 
 The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -13 Add} [Episode -01] [1080p HEVC | 1.03 GB]
   https://new1.filesdl.in/cloud/oWhok1sTWj  (FuckingFast, GDFlix, GoFile, Drivenext)
-The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -13 Add} [Episode -03] [1080p HEVC | 959.54 MB]
-  https://new1.filesdl.in/cloud/W1bWiDHvBa  (FuckingFast, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -13 Add} [Episode -04] [1080p HEVC | 0.99 GB]
   https://new1.filesdl.in/cloud/ZNLjTl0TnY  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -13 Add} [Episode -06] [1080p HEVC | 1.10 GB]
@@ -24,6 +22,8 @@ The Punisher - One Last Kill (2026) (Hindi (HQ) + English) Dual Audio Hollywood 
   https://new1.filesdl.in/cloud/1wvfo4NI59  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Kick (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.64 GB]
   https://new1.filesdl.in/cloud/8wOKyU260C  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+Sigma (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HEVC 10bit | 2.33 GB]
+  https://new1.filesdl.in/cloud/IYL0DkjzFL  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Comrade Kalyan (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HEVC | 2.57 GB]
   https://new1.filesdl.in/cloud/wuHOERT6Yr  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Meethe Mein Kya Hai (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.69 GB]
@@ -46,8 +46,6 @@ Apocalypse Z - New World (2026) (Hindi + English) Dual Audio Hollywood Movie HD 
   https://new1.filesdl.in/cloud/ihSm17UTk6  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Birthday Gift (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.13 GB]
   https://new1.filesdl.in/cloud/fzxptZ60c9  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Baththa (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HEVC 10bit | 2.52 GB]
-  https://new1.filesdl.in/cloud/1E39cX4eQF  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Runner (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.35 GB]
   https://new1.filesdl.in/cloud/N4dFSNd5lB  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Drive - The Pretenders (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HEVC | 1.64 GB]
@@ -84,6 +82,8 @@ Aasha (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD 
   https://new1.filesdl.in/cloud/aYma1TFuHq  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Jeet Ki Zid (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.57 GB]
   https://new1.filesdl.in/cloud/wwnQOa6Idr  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+DC (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HEVC 10bit | 2.08 GB]
+  https://new1.filesdl.in/cloud/Dy7XaksjuZ  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Weapons (2025) (Hindi HQ + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.80 GB]
   https://new1.filesdl.in/cloud/401BxLbVmO  (FuckingFast, GDFlix, GoFile, Drivenext)
 Sattam En Kaiyil For Justice (2024) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.44 GB]
@@ -102,8 +102,6 @@ Animals (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 
   https://new1.filesdl.in/cloud/SWnJbJFRU5  (FuckingFast, GDFlix, GoFile, Drivenext)
 Adbhut (2024) Bollywood Hindi Movie HD ESub [1080p HD | 2.64 GB]
   https://new1.filesdl.in/cloud/9hh3W9giIb  (FuckingFast, GDFlix, GoFile, Drivenext)
-Jailer (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HEVC 10bit | 2.41 GB]
-  https://new1.filesdl.in/cloud/lLQBNrkXqe  (FuckingFast, GDFlix, GoFile, Drivenext)
 Khalifa (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HEVC 10bit | 2.55 GB]
   https://new1.filesdl.in/cloud/cOUjtsc7Am  (FuckingFast, GDFlix, GoFile, Drivenext)
 Reporting Live (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.46 GB]
@@ -156,14 +154,10 @@ Love S01 (2026) (Hindi + Tamil) Dual Audio South Completed Web Series HEVC ESub 
   https://new1.filesdl.in/cloud/wBC7A8FzKh  (FuckingFast, GDFlix, GoFile, Drivenext)
 Romanchakam (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.84 GB]
   https://new1.filesdl.in/cloud/eDxOQmUh06  (GDFlix, GoFile, Drivenext)
-Pooja Meri Jaan (2026) Bollywood Hindi Movie HD ESub [1080p HEVC 10bit | 1.83 GB]
-  https://new1.filesdl.in/cloud/D93UuRPasi  (FuckingFast, GDFlix, GoFile)
 Paatki (2026) (Hindi + Gujarati) Dual Audio UnCut Bollywood Movie HD ESub [1080p HD | 2.47 GB]
   https://new1.filesdl.in/cloud/WpXhHDzJqU  (FuckingFast, GDFlix, GoFile, Drivenext)
 The End of Oak Street (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.37 GB]
   https://new1.filesdl.in/cloud/HiOQdkSnMD  (FuckingFast, GDFlix, GoFile, Drivenext)
-Monster (2022) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.72 GB]
-  https://new1.filesdl.in/cloud/nLKJp9NeoJ  (FuckingFast, GDFlix, GoFile, Drivenext)
 Doing Life (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.59 GB]
   https://new1.filesdl.in/cloud/QmkFVzcwRv  (FuckingFast, GDFlix, GoFile, Drivenext)
 Yaar Jigree Kasooti Degree (2026) Panjabi Movie HD ESub [1080p HEVC]
@@ -182,8 +176,6 @@ Basant Kaur (2026) Panjabi Movie HD ESub [1080p HD | 1.79 GB]
   https://new1.filesdl.in/cloud/YWEXPnJyVS  (FuckingFast, GDFlix, GoFile, Drivenext)
 Pani (2024) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.89 GB]
   https://new1.filesdl.in/cloud/FQZXuc6qxG  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Bombay Stories (2026) Bollywood Hindi Movie HD [1080p HD | 2.59 GB]
-  https://new1.filesdl.in/cloud/5TSDxqvcCY  (FuckingFast, GDFlix, GoFile, Drivenext)
 The Final Problem S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 2.77 GB]
   https://new1.filesdl.in/cloud/tMI1VsvexZ  (FuckingFast, GDFlix, GoFile, Drivenext)
 Medusa S01 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 6.67 GB]
@@ -220,8 +212,6 @@ The Love Hypothesis (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub 
   https://new1.filesdl.in/cloud/3UzFcGwfHb  (FuckingFast, GDFlix, GoFile)
 Rajwant (2024) Punjabi Movie HD ESub [1080p HD | 1.30 GB]
   https://new1.filesdl.in/cloud/xE6UAR2GQn  (FuckingFast, GDFlix, GoFile, Drivenext)
-Battle (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.61 GB]
-  https://new1.filesdl.in/cloud/rNaYzYOL37  (FuckingFast, GDFlix, GoFile, Drivenext)
 Baby Do Die Do (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.58 GB]
   https://new1.filesdl.in/cloud/ftS4IYsRnT  (FuckingFast, GDFlix, GoFile, Drivenext)
 Toy Story 5 (2026) (Hindi + English) Dual Audio Animated Movie HD ESub [1080p HD | 2.36 GB]
@@ -296,6 +286,8 @@ Deep Murder (2019) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [
   https://new1.filesdl.in/cloud/JmMp8qNSD9  (FuckingFast, GDFlix, GoFile, Drivenext)
 Haiwaan (2026) Bollywood Hindi Movie HQCam [1080p HD | 3.02 GB]
   https://new1.filesdl.in/cloud/snNPiALWgU  (FuckingFast, GDFlix, GoFile, Drivenext)
+Ghamasaan (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.81 GB]
+  https://new1.filesdl.in/cloud/2wnfLGmD7h  (FuckingFast, GDFlix, GoFile, Drivenext)
 Aaj Ka Mujrim (Student No 1) (2001) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.04 GB]
   https://new1.filesdl.in/cloud/5di8VS0o64  (FuckingFast, GDFlix, GoFile, Drivenext)
 Sharmaji Namkeen (2022) Bollywood Hindi Movie HD ESub [1080p HD | 2.69 GB]
@@ -460,8 +452,6 @@ Drivers Ed (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD
   https://new1.filesdl.in/cloud/o8gScJjWX5  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Little Brother (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.40 GB]
   https://new1.filesdl.in/cloud/2ZBU0yxru5  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Avatar The Last Airbender S02 (2026) (Hindi + English) Dual Audio Web Series HEVC ESub [Part-01] [1080p HEVC | 2.81 GB]
-  https://new1.filesdl.in/cloud/zFh0v7BNsw  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Sheep Detectives (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.74 GB]
   https://new1.filesdl.in/cloud/0GxLpIthK2  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Ini Utharam (2022) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.40 GB]
@@ -516,8 +506,6 @@ Bugsy (1991) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p 
   https://new1.filesdl.in/cloud/X7MRqg0ezs  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Arco (2025) (Hindi + English) Dual Audio Animation Movie BluRay HD ESub [1080p HD | 2.11 GB]
   https://new1.filesdl.in/cloud/ktfo3wbvUW  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Liger (2022) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.01 GB]
-  https://new1.filesdl.in/cloud/lgLqXGAeWf  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Gangubai Kathiawadi (2022) Bollywood Hindi Movie HD ESub [1080p HD | 3.02 GB]
   https://new1.filesdl.in/cloud/hyg9k61UcI  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Drishyam 2 (2022) Bollywood Hindi Movie HD ESub [1080p HD | 2.76 GB]
@@ -708,8 +696,6 @@ Gaayapadda Simham (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [
   https://new1.filesdl.in/cloud/4H0C6kfbAp  (Pixeldrain, GDFlix, GoFile, Drivenext)
 System (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.50 GB]
   https://new1.filesdl.in/cloud/u4V10Z6cq5  (Pixeldrain, GDFlix, GoFile, Drivenext)
-Ishqan De Lekhe (2026) Punjabi Movie HD ESub [1080p HEVC | 2.33 GB]
-  https://new1.filesdl.in/cloud/vWUVMCPzp5  (Pixeldrain, GDFlix, GoFile, Drivenext)
 TN 2026 (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.55 GB]
   https://new1.filesdl.in/cloud/wz6TBE4iu0  (Pixeldrain, GDFlix, Drivenext)
 Madhuvidhu (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.51 GB]
@@ -768,8 +754,6 @@ Kartavya (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.44 GB]
   https://new1.filesdl.in/cloud/bsCXrKE1wO  (Pixeldrain, GDFlix, GoFile, Drivenext)
 Exam S01 (2026) Hindi Completed Web Series HEVC ESub [1080p HEVC | 3.52 GB]
   https://new1.filesdl.in/cloud/t7sfChnjmu  (Pixeldrain, GDFlix, GoFile, Drivenext)
-Off Campus S01 (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 4.45 GB]
-  https://new1.filesdl.in/cloud/E1eysmKzix  (Pixeldrain, GDFlix, GoFile, Drivenext)
 Second Case of Seetharam (2026) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [1080p HEVC]
   https://new1.filesdl.in/cloud/j9WEx1baCp  (FuckingFast, Pixeldrain, GDFlix, GoFile)
 Love Today (2022) (Hindi HQ + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.91 GB]
@@ -916,6 +900,8 @@ Assi (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.51 GB]
   https://new1.filesdl.in/cloud/Bheyw8FGTr  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Do Deewane Seher Mein (2026) Bollywood Hindi Movie HD ESub [1080p HD | 2.66 GB]
   https://new1.filesdl.in/cloud/N8UKMsFn49  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+Agra (2025) Bollywood Hindi Movie HD ESub [1080p HD | 2.24 GB]
+  https://new1.filesdl.in/cloud/me17iUtC3Y  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Matka King S01 (2026) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.61 GB]
   https://new1.filesdl.in/cloud/VbwQylv2MY  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Balls Up (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.34 GB]
@@ -1204,8 +1190,6 @@ Now You See Me Now You Dont (2025) (Hindi + English) Dual Audio Hollywood Movie 
   https://new1.filesdl.in/cloud/clpjZbkaA8  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Legends of the Condor Heroes - The Gallants (2025) (Hindi + Chinese) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.89 GB]
   https://new1.filesdl.in/cloud/eiWhLl4oDI  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Kashmir Files (2022) Bollywood Hindi Movie HD ESub [1080p HD | 3.12 GB]
-  https://new1.filesdl.in/cloud/LIbPKXzi9u  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Good Fortune (2025) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.33 GB]
   https://new1.filesdl.in/cloud/NJzPfhHn8X  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 That Night S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 3.70 GB]
@@ -1358,6 +1342,8 @@ Pride And Prejudice (2005) (Hindi + English) Dual Audio Hollywood Movie BluRay H
   https://new1.filesdl.in/cloud/darWYI2suZ  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 The Night Agent S03 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [Ep.01-05] [1080p HEVC | 3.98 GB]
   https://new1.filesdl.in/cloud/1rhaK8Dput  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+The Night Agent S03 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [Ep.06-10] [1080p HEVC | 3.87 GB]
+  https://new1.filesdl.in/cloud/iXJgH4yrp7  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Rowdy Hero (Maari) (2015) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HEVC 10bit | 2.04 GB]
   https://new1.filesdl.in/cloud/d4qeDwLAP6  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Strangers - Chapter 2 (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.35 GB]
@@ -1432,8 +1418,6 @@ Amar Vishwas S01 (2026) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.02 
   https://new1.filesdl.in/cloud/J6jd07aIOp  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Anaganaga Oka Raju (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.97 GB]
   https://new1.filesdl.in/cloud/kmcyQgSoAM  (Pixeldrain, GDFlix, GoFile, Drivenext)
-Mana ShankaraVaraPrasad Garu (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HEVC]
-  https://new1.filesdl.in/cloud/V9byQ8Xmoq  (FuckingFast, Pixeldrain, GDFlix, GoFile)
 Primate (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.19 GB]
   https://new1.filesdl.in/cloud/FgHbqm16a5  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Count of Monte Cristo (2024) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 3.52 GB]
@@ -1466,6 +1450,8 @@ Mahaan (2022) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HEVC 1
   https://new1.filesdl.in/cloud/jhDn3zqh2x  (FuckingFast, GDFlix, GoFile)
 Thank You Dear (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.63 GB]
   https://new1.filesdl.in/cloud/khHcXxK0YG  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+Nari Nari Naduma Murari (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HEVC]
+  https://new1.filesdl.in/cloud/FcYnJfGa45  (FuckingFast, Pixeldrain, GDFlix, GoFile)
 DarkGame (2024) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.35 GB]
   https://new1.filesdl.in/cloud/kNubfcUol4  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Dil Dhadak Dhadak (Padi Padi Leche Manasu) (2018) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.22 GB]
@@ -1645,7 +1631,7 @@ One Last Adventure The Making of Stranger Things 5 (2026) (Hindi + English) Dual
 The Night Manager S02 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 4.59 GB]
   https://new1.filesdl.in/cloud/1OcD8FRJiA  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Night Manager S01 (2016) (Hindi + English) Dual Audio Completed Web Series BluRay HEVC ESub [1080p HEVC | 5.35 GB]
-  https://new1.filesdl.in/cloud/s4D6u89TlH  (FuckingFast, Pixeldrain, 10Gbps, GDFlix, GoFile, Drivenext)
+  https://new1.filesdl.in/cloud/s4D6u89TlH  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Asvins (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.49 GB]
   https://new1.filesdl.in/cloud/NyVIK4fbe0  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Three Billboards Outside Ebbing Missouri (2017) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.75 GB]
@@ -2210,6 +2196,8 @@ Ufff Yeh Siyapaa (2025) Bollywood Hindi Movie HD ESub [1080p HD | 2.30 GB]
   https://new1.filesdl.in/cloud/OiEfm1CW8z  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Nishaanchi (2025) Bollywood Hindi Movie HD ESub [1080p HD | 3.47 GB]
   https://new1.filesdl.in/cloud/PksylBFAj2  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+Kantara - A Legend Chapter -1 (2025) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.38 GB]
+  https://new1.filesdl.in/cloud/oyIBmCxpiL  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Lokah Chapter 1 - Chandra (2025) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.04 GB]
   https://new1.filesdl.in/cloud/16JD7PTsLa  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Witcher S04 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 6.29 GB]
@@ -2532,8 +2520,6 @@ Sena - Guardians Of The Nation S01 (2025) Hindi Completed Web Series HEVC ESub [
   https://new1.filesdl.in/cloud/h1K53YvVkQ  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Court Kacheri S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 2.37 GB]
   https://new1.filesdl.in/cloud/wxF3PVILh0  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Goodachari (Intelligent Khiladi) (2018) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.48 GB]
-  https://new1.filesdl.in/cloud/7cp3kgD40t  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Gentleman (2016) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.87 GB]
   https://new1.filesdl.in/cloud/ZKQDR8NP7g  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Robin Hood (2018) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 3.14 GB]
@@ -2730,6 +2716,8 @@ Campus Beats S04 (2024) Hindi Completed Web Series HEVC ESub [Ep.09-15] [1080p H
   https://new1.filesdl.in/cloud/EwmhtY3q6W  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Campus Beats S05 (2025) Hindi Completed Web Series HEVC ESub [Ep.01-08] [1080p HEVC | 3.92 GB]
   https://new1.filesdl.in/cloud/U1Jbz5Lf8s  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
+Campus Beats S05 (2025) Hindi Completed Web Series HEVC ESub [Ep.09-15] [1080p HEVC | 3.37 GB]
+  https://new1.filesdl.in/cloud/d8ZRCzF4at  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Campus Beats S03 (2023) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.01 GB]
   https://new1.filesdl.in/cloud/PJXo6M4OqA  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Campus Beats S02 (2023) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.11 GB]
@@ -2874,8 +2862,10 @@ Why Him (2016) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080
   https://new1.filesdl.in/cloud/jqGPHRnms8  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Baby and Baby (2025) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.68 GB]
   https://new1.filesdl.in/cloud/PvSUVWmYEG  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+Panchayat S04 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 5.07 GB]
+  https://new1.filesdl.in/cloud/ysFrmbzTKV  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Ishq Vishk Rebound (2024) Bollywood Hindi Movie HD ESub [1080p HD | 2.23 GB]
-  https://new1.filesdl.in/cloud/4G7AisXntb  (FuckingFast, Pixeldrain, 10Gbps, GDFlix, GoFile, Drivenext)
+  https://new1.filesdl.in/cloud/4G7AisXntb  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-01] [1080p HEVC | 901.74 MB]
   https://new1.filesdl.in/cloud/P6GqFaMjyw  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-02] [1080p HEVC | 1.05 GB]
@@ -2892,24 +2882,14 @@ The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode 
   https://new1.filesdl.in/cloud/XGrUCRdcJt  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-08] [1080p HEVC | 953.28 MB]
   https://new1.filesdl.in/cloud/TKxJBEwCuk  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-09] [1080p HEVC | 966.46 MB]
-  https://new1.filesdl.in/cloud/UCQr6DJtVK  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-10] [1080p HEVC | 990.64 MB]
-  https://new1.filesdl.in/cloud/blhS9E6GF3  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-11] [1080p HEVC | 963.82 MB]
-  https://new1.filesdl.in/cloud/xz7E4jKYZd  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-12] [1080p HEVC | 902.75 MB]
   https://new1.filesdl.in/cloud/OaP9h1Xnyf  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-13] [1080p HEVC | 938.01 MB]
   https://new1.filesdl.in/cloud/VT4fa0BEqw  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
-The Great Indian Kapil Show S03 (2025) Hindi Web Series HEVC ESub {🔰 Episode -14} [Episode-14] [1080p HEVC | 940.50 MB]
-  https://new1.filesdl.in/cloud/SAhaJ1pqvs  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Odela Railway Station (2022) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.09 GB]
   https://new1.filesdl.in/cloud/vdxRAMSyOr  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Manada Kadalu (2025) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.11 GB]
   https://new1.filesdl.in/cloud/VBkRFY3v7f  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-First Copy S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 3.76 GB]
-  https://new1.filesdl.in/cloud/RBtKDPk2ls  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Yuddhakaanda Chapter 2 (2025) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.06 GB]
   https://new1.filesdl.in/cloud/dAvVJukEXQ  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Kerala Crime Files S02 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 2.49 GB]
@@ -2954,8 +2934,6 @@ Aspirants S01 (2021) Hindi Completed Web Series HEVC ESub [1080p HEVC | 3.08 GB]
   https://new1.filesdl.in/cloud/xbrwLJGXfO  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Rana Naidu S02 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 5.07 GB]
   https://new1.filesdl.in/cloud/ugNy5qkmhU  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Blind Spot (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.42 GB]
-  https://new1.filesdl.in/cloud/dz4WwLyUmY  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Subham (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.40 GB]
   https://new1.filesdl.in/cloud/WCTLwUXiRd  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Kesari Chapter 2 (2025) Bollywood Hindi Movie HD ESub [1080p HD | 2.62 GB]
@@ -2972,8 +2950,6 @@ Jodi (2023) Panjabi Movie HD ESub [1080p HD | 2.48 GB]
   https://new1.filesdl.in/cloud/cv9SlDx3Yr  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Snow White (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.20 GB]
   https://new1.filesdl.in/cloud/lF4Z8PTSdg  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Ghostbusters - Afterlife (2021) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.70 GB]
-  https://new1.filesdl.in/cloud/Y5RZz3HOfJ  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Ghostbusters (2016) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 3.46 GB]
   https://new1.filesdl.in/cloud/PQ65OmMKGt  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Ghostbusters -2 (1989) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.04 GB]
@@ -3002,8 +2978,6 @@ Dhamaka (2022) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD |
   https://new1.filesdl.in/cloud/bRpVcNHmGt  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 illti (2025) Punjabi Movie HD ESub [1080p HD | 2.97 GB]
   https://new1.filesdl.in/cloud/aheJOLfxYi  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Dikkulu Choodaku Ramayya (2014) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.23 GB]
-  https://new1.filesdl.in/cloud/cvYKisprIk  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Devika And Danny S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HD | 4.37 GB]
   https://new1.filesdl.in/cloud/se9VZWhp0c  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Chhal Kapat - The Deception S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 1.85 GB]
@@ -3074,8 +3048,6 @@ The Last of Us S02 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC
   https://new1.filesdl.in/cloud/3nHUIMbCsE  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Aladdin (2019) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.39 GB]
   https://new1.filesdl.in/cloud/yKnHiIZGuk  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Tenu Ghodi Kinney Chadaya (2025) Punjabi Movie HD ESub [1080p HD | 2.26 GB]
-  https://new1.filesdl.in/cloud/m8X2LpdhsU  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Criminal Justice - Behind Closed Doors S01 (2020) Hindi Completed Web Series HEVC ESub [1080p HEVC | 5.19 GB]
   https://new1.filesdl.in/cloud/Z1RKkspDNv  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Criminal Justice S01 (2019) Hindi Completed Web Series HEVC ESub [Part-01 (Ep.01-05)] [1080p HEVC | 3.94 GB]
@@ -3104,8 +3076,6 @@ Paddington in Peru (2024) (Hindi + English) Dual Audio Animated Movie BluRay HD 
   https://new1.filesdl.in/cloud/uZiY0bQHjq  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Until Dawn (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.18 GB]
   https://new1.filesdl.in/cloud/UvfsAoXKCy  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Fear Street - Prom Queen (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HD | 2.24 GB]
-  https://new1.filesdl.in/cloud/2bpWmsUiVY  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 HIT - The Second Case (2022) (Hindi + Telugu) Dual Audio South UnCut Movie HD ESub [1080p HD | 2.95 GB]
   https://new1.filesdl.in/cloud/v6f4c3FR1z  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 HIT - The First Case (2020) (Hindi + Telugu) Dual Audio South UnCut Movie HD ESub [1080p HD | 3.33 GB]
@@ -3176,8 +3146,6 @@ Maranamass (2025) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080
   https://new1.filesdl.in/cloud/732L9uTVGH  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Once Upon a Time in Madras (2024) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.36 GB]
   https://new1.filesdl.in/cloud/mUjDxetAM2  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Song of Scorpions (2019) Bollywood Hindi Movie HD ESub [1080p HD | 1.99 GB]
-  https://new1.filesdl.in/cloud/dBaX9jE0tW  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Vaamana (2025) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.20 GB]
   https://new1.filesdl.in/cloud/40awzVmyOb  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Hippi (2019) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.93 GB]
@@ -3286,8 +3254,6 @@ Jannat 2 (2012) Bollywood Hindi Movie BluRay HD ESub [1080p HD | 2.65 GB]
   https://new1.filesdl.in/cloud/CEtUqG6Dmp  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Jannat (2008) Bollywood Hindi Movie HD ESub [1080p HD | 2.76 GB]
   https://new1.filesdl.in/cloud/vyjc5aeHXw  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
-Paisa Vasool (2017) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.62 GB]
-  https://new1.filesdl.in/cloud/RCqHGhUgsa  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Officer (2018) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.29 GB]
   https://new1.filesdl.in/cloud/2w4QxL9coq  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Kathakali (2016) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.33 GB]
@@ -3334,16 +3300,12 @@ Prey (2022) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p H
   https://new1.filesdl.in/cloud/8BngbElPhA  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Captain America - Brave New World (2025) (Hindi + English) Dual Audio MCU Movie HD [1080p HD | 2.55 GB]
   https://new1.filesdl.in/cloud/1raJmEHpWL  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Waking of a Nation S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.21 GB]
-  https://new1.filesdl.in/cloud/LHAbEhBQjy  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Mahadev Ka Gorakhpur (2024) Hindi Dubbed Movie HD ESub [1080p HD | 2.41 GB]
   https://new1.filesdl.in/cloud/O5lTy06dVD  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Legend of Hanuman S06 (2025) Hindi Animation Completed Web Series HEVC ESub [1080p HEVC | 1.91 GB]
   https://new1.filesdl.in/cloud/fNIheXPHcG  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Karma S01 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 4.46 GB]
   https://new1.filesdl.in/cloud/EgL5SmConN  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-The Gardener S01 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [1080p HEVC | 4.04 GB]
-  https://new1.filesdl.in/cloud/viwZJLDOR8  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Pravinkoodu Shappu (2025) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.96 GB]
   https://new1.filesdl.in/cloud/NwkenBSUy9  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Superboys of Malegaon (2025) (Hindi + English) Dual Audio Movie HD ESub [1080p HD | 2.74 GB]
@@ -3352,8 +3314,6 @@ Court - State Vs A Nobody (2025) (Hindi + Telugu) Dual Audio UnCut South Movie H
   https://new1.filesdl.in/cloud/JUWOSEhLC4  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Sweetheart (2025) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.91 GB]
   https://new1.filesdl.in/cloud/SWJwD795CY  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Crazxy (2025) Bollywood Hindi Movie HD ESub [1080p HD | 1.81 GB]
-  https://new1.filesdl.in/cloud/Gw5UNPoFgA  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Wolf Man (2025) (Hindi + Englsih) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 1.93 GB]
   https://new1.filesdl.in/cloud/LNPvq2oeSf  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Chhorii 2 (2025) Bollywood Hindi Movie HD ESub [1080p HD | 2.67 GB]
@@ -3374,10 +3334,6 @@ John Wick - Chapter 4 (2023) (Hindi + English) Dual Audio Hollywood Movie BluRay
   https://new1.filesdl.in/cloud/X6lKy4aDj0  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 FCUK - (Father Chitti Umaa Kaarthik) (2021) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 3.15 GB]
   https://new1.filesdl.in/cloud/pJ7UknyDvg  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-14 Days - Girlfriend Intlo (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.36 GB]
-  https://new1.filesdl.in/cloud/Ovm15eiJXb  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Connect (2022) (Hindi + Tamil) Dual Audio UnCut South Movie HDRip ESub [1080p HD | 1.98 GB]
-  https://new1.filesdl.in/cloud/9GqePmkyla  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Chamak S2 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.68 GB]
   https://new1.filesdl.in/cloud/iqWxflBudI  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Ascharya Fuck It (Ascharyachakit) (2018) Bollywood Hindi Movie HD ESub [1080p HD | 1.78 GB]
@@ -3400,8 +3356,6 @@ The Divine Fury (2019) (Hindi + Korean) Dual Audio Hollywood Movie BluRay HD ESu
   https://new1.filesdl.in/cloud/tzdRgiYLal  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 First Man (2018) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.97 GB]
   https://new1.filesdl.in/cloud/ysmDjkvGr6  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-House of David S01 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [Part-01] [1080p HEVC | 2.62 GB]
-  https://new1.filesdl.in/cloud/pwrZs2SXWU  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 House of David S01 (2025) (Hindi + English) Dual Audio Completed Web Series HEVC ESub [Part-02] [1080p HEVC | 2.52 GB]
   https://new1.filesdl.in/cloud/ax6mgtuInU  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Loveyapa (2025) Bollywood Hindi Movie HD ESub [1080p HD | 2.71 GB]
@@ -3414,8 +3368,6 @@ Logan (2017) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p 
   https://new1.filesdl.in/cloud/RiI0qP9LbC  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 X-Men - Days of Future Past (2014) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 3.10 GB]
   https://new1.filesdl.in/cloud/bJoemkuOdf  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Vasco Da Gama (2024) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.45 GB]
-  https://new1.filesdl.in/cloud/VEZSTlDRe2  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Rishte Naate (2025) Punjabi Movie HD ESub [1080p HD | 2.23 GB]
   https://new1.filesdl.in/cloud/QdHMAKmTLp  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 The Wolverine (2013) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub [1080p HD | 2.91 GB]
@@ -3482,8 +3434,6 @@ Moon Knight S01 (2022) (Hindi + English) Dual Audio MCU Completed Web Series HEV
   https://new1.filesdl.in/cloud/ydGpxvq43A  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Kanneda S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 3.72 GB]
   https://new1.filesdl.in/cloud/jZPYJGwbq4  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
-Dragon (2025) (Hindi + Tamil) Daul Audio UnCut South Movie HD ESub [1080p HD | 3.01 GB]
-  https://new1.filesdl.in/cloud/yuqfW7SUBF  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Khakee - The Bengal Chapter S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.94 GB]
   https://new1.filesdl.in/cloud/yb9kZtKiPr  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Loot Kaand S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 2.29 GB]
@@ -3755,7 +3705,7 @@ Mr. Bachchan (2024) (Hindi + Telugu) Dual Audio UnCut Movie HD ESub [1080p HD | 
 Jalwayu Enclave (2022) Punjabi Movie HD ESub [1080p HD | 2.25 GB]
   https://new1.filesdl.in/cloud/viHAaYBCel  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Nishabdham (2020) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.56 GB]
-  https://new1.filesdl.in/cloud/pwaPyBCOsi  (FuckingFast, Pixeldrain, 10Gbps, GDFlix, Drivenext)
+  https://new1.filesdl.in/cloud/pwaPyBCOsi  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Ek Farzi Love Story S01 (2025) Hindi Completed Web Series HEVC ESub [Part-01(Ep.01-10)] [1080p HEVC | 3.28 GB]
   https://new1.filesdl.in/cloud/NAyuK19XcG  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Ek Farzi Love Story S01 (2025) Hindi Completed Web Series HEVC ESub [Part-02(Ep.11-20)] [1080p HEVC | 3.06 GB]
@@ -3764,8 +3714,6 @@ Black Warrant S01 (2025) Hindi Completed Web Series HEVC ESub [1080p HEVC | 4.69
   https://new1.filesdl.in/cloud/9tbpUamsdu  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Sookshmadarshini (2025) (Hindi  + Malayalam) Dual Audio UnCut South Movie HD ESub [1080p HEVC | 2.07 GB]
   https://new1.filesdl.in/cloud/Hw8esUcDWy  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
-Bachchala Malli (2024) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub [1080p HD | 2.40 GB]
-  https://new1.filesdl.in/cloud/W69bRzSn7c  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 The Sabarmati Report (2024) Bollywood Hindi Movie HD ESub [1080p HD | 2.37 GB]
   https://new1.filesdl.in/cloud/YJBtPCoRrN  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Ui (2024) South Hindi Dubbed Movie HD ESub [1080p HD | 2.47 GB]
@@ -4362,8 +4310,6 @@ MCA (Middle Class Abbayi) (2017) (Hindi + Telugu) Dual Audio UnCut Movie HD ESub
   https://new1.filesdl.in/cloud/Az4Y8MeiqV  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Krishna Ki Love Story (Krishna Gaadi Veera Prema Gaadh) (2016) (Hindi + Telugu) Dual Audio UnCut Movie BluRay HD ESub [1080p HEVC 10bit | 2.18 GB]
   https://new1.filesdl.in/cloud/kDYM3TdqOf  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
-Hey Sinamika (2022) (Hindi + Tamil) Dual Audio UnCut Movie HD ESub [1080p HD | 3.05 GB]
-  https://new1.filesdl.in/cloud/euAtdN7sOvh43o2  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Aagadu (Encounter Shankar) (2014) (Hindi + Telugu) Dual Audio UnCut Movie BluRay HD ESub [1080p HD | 3.35 GB]
   https://new1.filesdl.in/cloud/drF9JnIcrAM9K3N  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Tholi Prema (2018) (Hindi + Telugu) Dual Audio UnCut Movie HD ESub [1080p HD | 2.63 GB]
@@ -4452,6 +4398,8 @@ Harold and the Purple Crayon (2024) (Hindi + English) Dual Audio Movie HD ESub [
   https://new1.filesdl.in/cloud/zQiQ7nYOhIgagfx  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Mark Antony (2023) (Hindi + Tamil) Dual Audio UnCut Movie HD ESub [1080p HEVC 10bit | 2.24 GB]
   https://new1.filesdl.in/cloud/jKDiz7BOGf  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
+Munjya (2024) Bollywood Hindi Movie HD ESub [1080p HD | 2.38 GB]
+  https://new1.filesdl.in/cloud/itmt5dPFEwQ6HvD  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Maestro (2021) (Hindi + Telugu) Dual Audio UnCut Movie HD ESub [1080p HD | 2.79 GB]
   https://new1.filesdl.in/cloud/6opwRDYEFzEI21W  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Border (1997) Bollywood Hindi Movie HD ESub [1080p HEVC | 2.94 GB]
@@ -4584,8 +4532,6 @@ Kill (2024) Bollywood Hindi Movie HD ESub [1080p HEVC 10bit | 1.57 GB]
   https://new1.filesdl.in/cloud/xADM4kaLWc  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Bad Boys - Ride or Die (2024) (Hindi + English) Dual Audio Hollywood Movie HD ESub [1080p HEVC 10bit | 2.49 GB]
   https://new1.filesdl.in/cloud/6ztXfybRWj  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
-Pathaan (2023) Bollywood Hindi Movie HD ESub [1080p HEVC | 1.40 GB]
-  https://new1.filesdl.in/cloud/trnQc68PQgiDSBW  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Zero (2018) Bollywood Hindi Movie BluRay HD ESub [1080p HD | 3.12 GB]
   https://new1.filesdl.in/cloud/nJv4knOe4douhaG  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Jab Harry Met Sejal (2017) Bollywood Hindi Movie BluRay HD ESub [1080p HD | 2.82 GB]
@@ -4702,6 +4648,8 @@ Kal Ho Naa Ho (2003) Bollywood Hindi Movie BluRay HD ESub [1080p HEVC 10bit | 2.
   https://new1.filesdl.in/cloud/82HFiV4yOs  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Chalte Chalte (2003) Bollywood Hindi Movie BluRay HD ESub [1080p HD | 3.27 GB]
   https://new1.filesdl.in/cloud/QhsoMKmuuqyt8MS  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
+Saaho (2019) South Hindi Dubbed Movie HD ESub [1080p HD | 3.27 GB]
+  https://new1.filesdl.in/cloud/caOmlj0ZESEok67  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Shakti – The Power (2002) Bollywood Hindi Movie HD ESub [1080p HD | 3.19 GB]
   https://new1.filesdl.in/cloud/3C9px3g8UNZ0cyp  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Hum Tumhare Hain Sanam (2002) Bollywood Hindi Movie HD ESub [1080p HD | 3.27 GB]
@@ -5050,8 +4998,6 @@ Amar Singh Chamkila (2024) Hindi Full Movie HD ESub [1080p HD | 2.85 GB]
   https://new1.filesdl.in/cloud/0de6fPxiNzPCR6M  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Joshua (2024) {Hindi + Tamil} Dual Audio UnCut Movie HD ESub [1080p HD | 2.59 GB]
   https://new1.filesdl.in/cloud/bIYTtEcJFDhTbTK  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
-Warning 2 (2024) Punjabi Movie HD ESub [1080p HD | 2.46 GB]
-  https://new1.filesdl.in/cloud/8PkyM9cHbupMoSZ  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Fallout S01 (2024) {Hindi + English} Dual Audio Completed Web Series HEVC ESub [Part-01 (Ep.01-04)] [1080p HEVC | 3.43 GB]
   https://new1.filesdl.in/cloud/4cP25Y2ztUZX1Nv  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Fallout S01 (2024) {Hindi + English} Dual Audio Completed Web Series HEVC ESub [Part-02 (Ep.05-08)] [1080p HEVC | 3.16 GB]
@@ -5317,7 +5263,7 @@ Revolt (2017) {Hindi + English} Dual Audio Movie BluRay HD ESub [1080p HD | 1.83
 Rebel (2012) {Hindi + Telugu} Dual Audio Full Movie HD BluRay HD ESub [1080p HD | 3.26 GB]
   https://new1.filesdl.in/cloud/cP2RSw4RATCqeHz  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Lift (2024) {Hindi + English} Dual Audio Full Movie HD ESub [1080p HD | 2.04 GB]
-  https://new1.filesdl.in/cloud/16Oc3GWonm9N3iz  (FuckingFast, Pixeldrain, 10Gbps, GDFlix, Drivenext)
+  https://new1.filesdl.in/cloud/16Oc3GWonm9N3iz  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Alienoid (2022) {Hindi + Korean} Dual Audio Full Movie BluRay HD ESub [1080p HD | 3.26 GB]
   https://new1.filesdl.in/cloud/e3aj7bmWXroU4Qe  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Killer Soup S01 (2024) Hindi Web Series HEVC ESub [Part-01 (Ep.01-04)] [1080p HEVC | 2.69 GB]
@@ -5994,8 +5940,6 @@ Kanjoos Makhichoos (2023) Bollywood Hindi Full Movie HD ESub [1080p HD | 1.72 GB
   https://new1.filesdl.in/cloud/Su0nyW5gzkyzDUj  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Purusha Pretham (2023) South Hindi Dubbed UnCut Full Movie HD ESub [1080p HD]
   https://new1.filesdl.in/oldmf/9vaMX3Dg37  (missing_fsl)
-Pathaan (2023) Bollywood Hindi Full Movie HD ESub [1080p HEVC | 1.40 GB]
-  https://new1.filesdl.in/cloud/trnQc68PQgiDSBW  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Kaapa (2023) South Hindi Dubbed UnCut {Hindi + Malayalam} Full Movie HD ESub [1080p HD | 2.51 GB]
   https://new1.filesdl.in/cloud/1y0W4NiL8lywLoi  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Carnival Row S2 (2023) Hindi Completed Web Series HEVC ESub [Part-1] [1080p HD | 3.17 GB]
@@ -6324,8 +6268,6 @@ Hulk (2003) (Hindi + English) Dual Audio MCU Hollywood Movie BluRay HD ESub [108
   https://new1.filesdl.in/cloud/M6Vh4YLTudHSan2  (FuckingFast, Pixeldrain, GDFlix, Drivenext)
 Uri - The Surgical Strike (2019) Bollywood Hindi Movie BluRay HD ESub [1080p HEVC 10bit]
   https://new1.filesdl.in/cloud/C8rjPhvoZG  (FuckingFast, Pixeldrain, GDFlix, GoFile)
-Bajirao Mastani (2015) Bollywood Hindi Movie BluRay HD ESub [1080p HD | 3.12 GB]
-  https://new1.filesdl.in/cloud/wocvDOK3bR  (FuckingFast, Pixeldrain, GDFlix, GoFile, Drivenext)
 Goliyon Ki Raasleela Ram-Leela (2013) Bollywood Hindi Movie BluRay HD ESub [1080p HD | 3.12 GB]
   https://new1.filesdl.in/cloud/5AziGTXcPz  (GDFlix, GoFile, Drivenext)
 Gullak S02 (2021) Hindi Completed Web Series HEVC ESub [1080p HEVC | 3.31 GB]
