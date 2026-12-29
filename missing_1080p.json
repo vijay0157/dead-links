@@ -1,11 +1,28 @@
 {
-  "updated_at": "2026-12-28 12:53:48 UTC",
-  "total_1080p_checked": 4286,
-  "missing_count": 3567,
-  "sized_count": 3364,
-  "total_size_gb": 9596.03,
-  "total_size_tb": 9.37,
+  "updated_at": "2026-12-29 12:02:09 UTC",
+  "total_1080p_checked": 4289,
+  "missing_count": 3573,
+  "sized_count": 3385,
+  "total_size_gb": 9645.77,
+  "total_size_tb": 9.42,
   "items": [
+    {
+      "title": "The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -14 Add} [Episode -01]",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/oWhok1sTWj",
+      "logo": "https://webp.iwebp.top/webp/280-380-3x-img.iwebp.top/images/imagecloud/poster_5909.png",
+      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/yzTgav5PaO|1080p HEVC|https://new1.filesdl.in/cloud/oWhok1sTWj",
+      "size": "1.03 GB",
+      "size_gb": 1.03,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
     {
       "title": "The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -14 Add} [Episode -02]",
       "quality": "1080p HEVC",
@@ -75,22 +92,6 @@
       ]
     },
     {
-      "title": "The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -14 Add} [Episode -11]",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/o7WJ1BMKvJ",
-      "logo": "https://webp.iwebp.top/webp/280-380-3x-img.iwebp.top/images/imagecloud/poster_5909.png",
-      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/JmMxg5zNTG|1080p HD|https://new1.filesdl.in/cloud/o7WJ1BMKvJ",
-      "size": "1.28 GB",
-      "size_gb": 1.28,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Hail Mary (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/HfJ4kdNsjy",
@@ -101,24 +102,6 @@
       "status": "missing_fsl",
       "available_servers": [
         "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Doosra (2026) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/vgdArxyHZw",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6224.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Nx5MoU9DJX|720p HEVC|https://new1.filesdl.in/cloud/rvVY3GKS6c|720p HD|https://new1.filesdl.in/cloud/4QyzZFea2O|1080p HD|https://new1.filesdl.in/cloud/vgdArxyHZw",
-      "size": "1.58 GB",
-      "size_gb": 1.58,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "CloudDirect",
         "GDFlix",
         "GoFile",
         "Drivenext"
@@ -137,6 +120,42 @@
         "FuckingFast",
         "Pixeldrain",
         "CloudDirect",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Killer (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/baa7132bf8",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6206.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/2c5f1cbb73|720p HEVC|https://new1.filesdl.in/cloud/222ce2a86b|720p HD|https://new1.filesdl.in/cloud/73d1095e95|1080p HD|https://new1.filesdl.in/cloud/baa7132bf8|1080p WEB-DL|https://new1.filesdl.in/cloud/114c78c434",
+      "size": "2.66 GB",
+      "size_gb": 2.66,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "10Gbps",
+        "CloudDirect",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -13 Add} [Episode -01]",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/oWhok1sTWj",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5909.png",
+      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/yzTgav5PaO|1080p HEVC|https://new1.filesdl.in/cloud/oWhok1sTWj",
+      "size": "1.03 GB",
+      "size_gb": 1.03,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
         "GDFlix",
         "GoFile",
         "Drivenext"
@@ -211,48 +230,16 @@
       ]
     },
     {
-      "title": "The Great Indian Kapil Show S05 (2026) Hindi Completed Web Series HEVC ESub {Episode -13 Add} [Episode -11]",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/o7WJ1BMKvJ",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5909.png",
-      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/JmMxg5zNTG|1080p HD|https://new1.filesdl.in/cloud/o7WJ1BMKvJ",
-      "size": "1.28 GB",
-      "size_gb": 1.28,
+      "title": "Krishnamma (2024) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/MUaYdbhNES",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6160.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/qODj7hHuKE|720p HEVC|https://new1.filesdl.in/cloud/PRpF6oqXZU|720p HEVC 10bit|https://new1.filesdl.in/cloud/lf2ygePF8b|720p HD|https://new1.filesdl.in/cloud/unvhtyBsTr|1080p HEVC 10bit|https://new1.filesdl.in/cloud/MUaYdbhNES|1080p HD|https://new1.filesdl.in/cloud/M2mVCdx6P7|1080p WEB-DL|https://new1.filesdl.in/cloud/fNcMuF5BT2|2160p WEB-DL|https://new1.filesdl.in/cloud/d5MwLn4Zz1",
+      "size": "1.93 GB",
+      "size_gb": 1.93,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "The Murder of JonBenet Ramsey S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/8VSUJXEnwq",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6182.png?dl1",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/B0n5ZQY7Gh|720p HEVC|https://new1.filesdl.in/cloud/NxB052gzOL|1080p HEVC|https://new1.filesdl.in/cloud/8VSUJXEnwq",
-      "size": "5.06 GB",
-      "size_gb": 5.06,
-      "status": "missing_fsl",
-      "available_servers": [
-        "Pixeldrain",
-        "CloudDirect",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Paayum Oli Nee Yenakku (2023) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/ffgGd16J3e",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6178.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/xQKfpui1Ih|720p HEVC|https://new1.filesdl.in/cloud/ysg2aWjQiN|720p HD|https://new1.filesdl.in/cloud/01r93fRnBf|1080p HD|https://new1.filesdl.in/cloud/ffgGd16J3e|1080p WEB-DL|https://new1.filesdl.in/cloud/qcRyxnv3Ue",
-      "size": "2.69 GB",
-      "size_gb": 2.69,
-      "status": "missing_fsl",
-      "available_servers": [
         "Pixeldrain",
         "CloudDirect",
         "GDFlix",
@@ -333,23 +320,6 @@
       ]
     },
     {
-      "title": "Campus Beats S07 (2026) Hindi Completed Web Series HEVC ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/cguz88XWpg",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6177.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Zf5Rz1zqp0|720p HEVC|https://new1.filesdl.in/cloud/8Ms58K02KM|1080p HEVC|https://new1.filesdl.in/cloud/cguz88XWpg",
-      "size": "5.81 GB",
-      "size_gb": 5.81,
-      "status": "missing_fsl",
-      "available_servers": [
-        "Pixeldrain",
-        "CloudDirect",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Month of Madhu (2023) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/qg7ihxMV95",
@@ -357,23 +327,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/E6ULFfMwYV|720p HEVC|https://new1.filesdl.in/cloud/soxPXZfulW|720p HD|https://new1.filesdl.in/cloud/qRkxA87Gm3|1080p HD|https://new1.filesdl.in/cloud/qg7ihxMV95|1080p WEB-DL|https://new1.filesdl.in/cloud/1sgopzSDZL",
       "size": "2.72 GB",
       "size_gb": 2.72,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "O Saathi Re S01 (2026) Hindi Completed Web Series HEVC ESub [Ep.01-06]",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/EKtC0gmohS",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6143.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/dMQkU4tsJt|720p HEVC|https://new1.filesdl.in/cloud/s07cb542yj|1080p HD|https://new1.filesdl.in/cloud/EKtC0gmohS",
-      "size": "4.23 GB",
-      "size_gb": 4.23,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -451,6 +404,23 @@
       ]
     },
     {
+      "title": "Mookuthi Amman 2 (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/z6jUtVpfvE",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6139.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/tTBaHUb3Hy|720p HEVC|https://new1.filesdl.in/cloud/adg0E7zPyi|720p HD|https://new1.filesdl.in/cloud/PPBdJepHjg|1080p HEVC|https://new1.filesdl.in/cloud/z6jUtVpfvE|1080p HD|https://new1.filesdl.in/cloud/YSW99Hb11l|2160p WEB-DL|https://new1.filesdl.in/cloud/Q4UCZdSu52",
+      "size": "2.35 GB",
+      "size_gb": 2.35,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Dalimb (2026) Bollywood Hindi Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/MSKiH5Iq3f",
@@ -475,6 +445,40 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/h5oWd6A64r|720p HEVC|https://new1.filesdl.in/cloud/RwEnSIgDtC|720p HD|https://new1.filesdl.in/cloud/tBIzHpsaYu|1080p HD|https://new1.filesdl.in/cloud/gEVo0OFHa2",
       "size": "2.40 GB",
       "size_gb": 2.4,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "1917 (2019) (Hindi HQ + English) Dual Audio Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/Kd3jN5ziv1",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6136.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/6xVTCCY0HA|720p HEVC|https://new1.filesdl.in/cloud/jYVN46wtCe|720p HD|https://new1.filesdl.in/cloud/O8HsiGRBqE|1080p HD|https://new1.filesdl.in/cloud/Kd3jN5ziv1|1080p UHD|https://new1.filesdl.in/cloud/2wO6AS6D3P",
+      "size": "2.59 GB",
+      "size_gb": 2.59,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Hope (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/umrqIQa1BO",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6134.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/3EEAZ0ero9|720p HEVC|https://new1.filesdl.in/cloud/vJk36mgzDj|720p HD|https://new1.filesdl.in/cloud/3v7xrl8bJx|1080p HD|https://new1.filesdl.in/cloud/umrqIQa1BO|1080p WEB-DL|https://new1.filesdl.in/cloud/comCQYYxEk",
+      "size": "3.13 GB",
+      "size_gb": 3.13,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -638,6 +642,23 @@
       ]
     },
     {
+      "title": "Haiku (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/FLHi28P2zH",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6085.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/9bxEdEWzB2|720p HEVC|https://new1.filesdl.in/cloud/bLIF1Dm2im|720p HD|https://new1.filesdl.in/cloud/jbXnY7fdWb|1080p HD|https://new1.filesdl.in/cloud/FLHi28P2zH|1080p WEB-DL|https://new1.filesdl.in/cloud/MLTdQYw5oj",
+      "size": "2.87 GB",
+      "size_gb": 2.87,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Drones (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/Xp6EgQOXtp",
@@ -786,6 +807,23 @@
       ]
     },
     {
+      "title": "Premada Oorali (2026) (Hindi + Kannada) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/YpHjEIiuga",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6077.png?dl1",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/ZupVwCfkj2|720p HEVC|https://new1.filesdl.in/cloud/1Z5fQxo3uD|720p HD|https://new1.filesdl.in/cloud/MIwl2ZdprU|1080p HD|https://new1.filesdl.in/cloud/YpHjEIiuga|1080p WEB-DL|https://new1.filesdl.in/cloud/mQg6RhsrdI|2160p WEB-DL|https://new1.filesdl.in/cloud/kHVvAwy82p",
+      "size": "3.11 GB",
+      "size_gb": 3.11,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Marrow (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/FdNkQFcALo",
@@ -905,13 +943,30 @@
       ]
     },
     {
-      "title": "Baththa (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/1E39cX4eQF",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6008.png?dl1",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/MuaJPwghEs|720p HEVC|https://new1.filesdl.in/cloud/cc6GOMFFfK|720p HEVC 10bit|https://new1.filesdl.in/cloud/QBSrUJtyoJ|720p HD|https://new1.filesdl.in/cloud/npEXNjQvqc|1080p HEVC 10bit|https://new1.filesdl.in/cloud/1E39cX4eQF|1080p HD|https://new1.filesdl.in/cloud/WiNRH0qPDc|1080p WEB-DL|https://new1.filesdl.in/cloud/wEzfs5oir1|2160p WEB-DL|https://new1.filesdl.in/cloud/fCgVkFLSjZ",
-      "size": "2.52 GB",
-      "size_gb": 2.52,
+      "title": "Resident Evil (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/fTtyB9a3hp",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6028.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/AGMza386nq|720p HEVC|https://new1.filesdl.in/cloud/W5f8xfFoto|720p HD|https://new1.filesdl.in/cloud/yH087OjP7F|1080p HD|https://new1.filesdl.in/cloud/fTtyB9a3hp|1080p WEB-DL|https://new1.filesdl.in/cloud/ZXhieq6VAI",
+      "size": "2.30 GB",
+      "size_gb": 2.3,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Akka S01 (2026) Hindi Completed Web Series HEVC ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/rx0kjOvRbZ",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6017.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/ODdSpnSpvK|720p HEVC|https://new1.filesdl.in/cloud/bYcRjchBjE|1080p HEVC|https://new1.filesdl.in/cloud/rx0kjOvRbZ",
+      "size": "2.80 GB",
+      "size_gb": 2.8,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -929,6 +984,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/OaHc7RD9NI|720p HEVC|https://new1.filesdl.in/cloud/N5PtDpvTgL|720p HD|https://new1.filesdl.in/cloud/OVa6QzJFRR|1080p HD|https://new1.filesdl.in/cloud/N4dFSNd5lB|1080p WEB-DL|https://new1.filesdl.in/cloud/Q2adJcMA1q",
       "size": "2.35 GB",
       "size_gb": 2.35,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Drive - The Pretenders (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/TVcbf0OR5Y",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6006.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/GAhyzWnFSs|720p HEVC|https://new1.filesdl.in/cloud/AIfn6dM9iG|720p HD|https://new1.filesdl.in/cloud/x0ypn3HFUi|1080p HEVC|https://new1.filesdl.in/cloud/TVcbf0OR5Y|1080p HD|https://new1.filesdl.in/cloud/qTyXhOeIfL|1080p WEB-DL|https://new1.filesdl.in/cloud/vPIlHSWLJ5|2160p WEB-DL|https://new1.filesdl.in/cloud/W0NLwZKzQc",
+      "size": "1.64 GB",
+      "size_gb": 1.64,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -1107,23 +1179,6 @@
       ]
     },
     {
-      "title": "Clap (2022) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/PO46F01RfV",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5962.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Heh2gv39YI|720p HEVC|https://new1.filesdl.in/cloud/BfzyqtkIU7|720p HD|https://new1.filesdl.in/cloud/ivQDOXWUxn|1080p HD|https://new1.filesdl.in/cloud/PO46F01RfV|1080p WEB-DL|https://new1.filesdl.in/cloud/1u3apKxVjk",
-      "size": "2.50 GB",
-      "size_gb": 2.5,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Prahaar (2026) Bollywood Hindi Movie HQCam",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/RV9nuzyPwv",
@@ -1174,23 +1229,6 @@
       ]
     },
     {
-      "title": "Colony (2026) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/BUJR8IIn8R",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5956.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/irsJBSk1Ja|720p HEVC|https://new1.filesdl.in/cloud/cGvbSHLCNl|720p HD|https://new1.filesdl.in/cloud/30fuoyfDzd|1080p HD|https://new1.filesdl.in/cloud/BUJR8IIn8R|1080p UHD|https://new1.filesdl.in/cloud/aQ5jxn7AEk",
-      "size": "2.51 GB",
-      "size_gb": 2.51,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Aasha (2026) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/aYma1TFuHq",
@@ -1215,23 +1253,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/W6wzqcN7ay|720p HEVC|https://new1.filesdl.in/cloud/LjNof0dlwQ|720p HD|https://new1.filesdl.in/cloud/XamB5X6Dzp|1080p HD|https://new1.filesdl.in/cloud/wwnQOa6Idr|2160p WEB-DL|https://new1.filesdl.in/cloud/rpB3iZGVRQ",
       "size": "2.57 GB",
       "size_gb": 2.57,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "DC (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/Dy7XaksjuZ",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5579.png?dl1",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/VQ8AW0vZPE|720p HEVC|https://new1.filesdl.in/cloud/RIyJZPef30|720p HEVC 10bit|https://new1.filesdl.in/cloud/R48QjL9CIP|720p HD|https://new1.filesdl.in/cloud/tRvTS13QBn|1080p HEVC 10bit|https://new1.filesdl.in/cloud/Dy7XaksjuZ|1080p HD|https://new1.filesdl.in/cloud/eGSPaUCM3x|1080p WEB-DL|https://new1.filesdl.in/cloud/YSu0Dfs5ZN|2160p HEVC|https://new1.filesdl.in/cloud/xKj3PsAvS8|2160p WEB-DL|https://new1.filesdl.in/cloud/QpriBaSlHD",
-      "size": "2.08 GB",
-      "size_gb": 2.08,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -1478,22 +1499,6 @@
       ]
     },
     {
-      "title": "Epic - First Semester (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/LxHGtPKyiC",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5928.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/nFzBDvCvWJ|720p HEVC|https://new1.filesdl.in/cloud/TNby2BHOJr|720p HD|https://new1.filesdl.in/cloud/J4PB4pOSeX|1080p HEVC 10bit|https://new1.filesdl.in/cloud/LxHGtPKyiC|1080p HD|https://new1.filesdl.in/cloud/hSgVmLvZYk|1080p WEB-DL|https://new1.filesdl.in/cloud/NrYXvHp9zo|2160p HEVC|https://new1.filesdl.in/cloud/qVkg0OQfAc|2160p WEB-DL|https://new1.filesdl.in/cloud/HJoB9WkL7y",
-      "size": "",
-      "size_gb": 0.0,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Reporting Live (2026) Bollywood Hindi Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/YAvRjbZtAG",
@@ -1561,6 +1566,22 @@
       ]
     },
     {
+      "title": "Mandaadi (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/bSPOZlltJK",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5918.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/H7DKxMf8Oa|720p HEVC|https://new1.filesdl.in/cloud/hlgVA9VvFT|720p HD|https://new1.filesdl.in/cloud/Mhpch0p823|1080p HEVC 10bit|https://new1.filesdl.in/cloud/bSPOZlltJK|1080p HD|https://new1.filesdl.in/cloud/ccfKAbR0kr|1080p WEB-DL|https://new1.filesdl.in/cloud/7BC5x4ho20|2160p HEVC|https://new1.filesdl.in/cloud/09kzBKH3AD|2160p WEB-DL|https://new1.filesdl.in/cloud/Kh3P5UIRvn",
+      "size": "",
+      "size_gb": 0.0,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Meesaya Murukku (2017) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/JuTiMOV8K5",
@@ -1619,6 +1640,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/dgvr18OS53|720p HEVC|https://new1.filesdl.in/cloud/qDydb7SqAy|1080p HEVC|https://new1.filesdl.in/cloud/0jKBPRJ68e",
       "size": "3.95 GB",
       "size_gb": 3.95,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Lanterns S01 (2026) (Hindi + English) Dual Audio Completed Web Series HEVC ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/3DnpRxzKd3",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5922.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/XFzoHOhmCF|720p HEVC|https://new1.filesdl.in/cloud/ORZi9uaJjR|1080p HEVC|https://new1.filesdl.in/cloud/3DnpRxzKd3",
+      "size": "6.32 GB",
+      "size_gb": 6.32,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -1746,6 +1784,23 @@
       ]
     },
     {
+      "title": "Crazy Fellow (2022) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/V1qcahOWbj",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5905.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/fuxqAHPXdM|720p HEVC|https://new1.filesdl.in/cloud/N7HWMExFkL|720p HD|https://new1.filesdl.in/cloud/wvISjP9HCB|1080p HD|https://new1.filesdl.in/cloud/V1qcahOWbj|1080p WEB-DL|https://new1.filesdl.in/cloud/1JV7mW8uxL",
+      "size": "2.79 GB",
+      "size_gb": 2.79,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Vadam (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/B2aluCsbn8",
@@ -1775,23 +1830,6 @@
         "FuckingFast",
         "GDFlix",
         "GoFile"
-      ]
-    },
-    {
-      "title": "Mocktail S01 (2026) Hindi Completed Web Series(18+) HEVC ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/iyOEQUhviZ",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5907.png?dl2",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/51JzpFD9qT|720p HEVC|https://new1.filesdl.in/cloud/jCYjuMVWWf|1080p HD|https://new1.filesdl.in/cloud/iyOEQUhviZ",
-      "size": "2.13 GB",
-      "size_gb": 2.13,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
       ]
     },
     {
@@ -2092,23 +2130,6 @@
       ]
     },
     {
-      "title": "Basant Kaur (2026) Panjabi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/YWEXPnJyVS",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5896.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/F2vZNok15w|720p HEVC|https://new1.filesdl.in/cloud/cnuiQSLho2|720p HD|https://new1.filesdl.in/cloud/l4eqEIBsd0|1080p HD|https://new1.filesdl.in/cloud/YWEXPnJyVS",
-      "size": "1.79 GB",
-      "size_gb": 1.79,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Pani (2024) (Hindi + Malayalam) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/FQZXuc6qxG",
@@ -2267,6 +2288,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/IneJRLjVBG|720p HEVC|https://new1.filesdl.in/cloud/xqxFT4EOlO|720p HD|https://new1.filesdl.in/cloud/G838QUMTKo|1080p HD|https://new1.filesdl.in/cloud/CPcRyEptUs|1080p WEB-DL|https://new1.filesdl.in/cloud/dkL1USua2D|2160p WEB-DL|https://new1.filesdl.in/cloud/HAYQ7feIJj",
       "size": "2.49 GB",
       "size_gb": 2.49,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Mahakavya - Shri Ramayan Katha (2026) Bollywood Hindi Movie HQCam",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/V2zJiLEp65",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5866.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/npiAM8gVYg|720p HEVC|https://new1.filesdl.in/cloud/UAT7CmgQGs|720p HD|https://new1.filesdl.in/cloud/SOTllM9Xyg|1080p HD|https://new1.filesdl.in/cloud/V2zJiLEp65",
+      "size": "3.33 GB",
+      "size_gb": 3.33,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -3702,23 +3740,6 @@
       ]
     },
     {
-      "title": "Dhamaal 4 (2026) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/svlU14zK56",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5769.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Mzr5ewH6oe|720p HEVC|https://new1.filesdl.in/cloud/1eWz3JxBqU|720p HD|https://new1.filesdl.in/cloud/QiJaKN1D2R|1080p HD|https://new1.filesdl.in/cloud/svlU14zK56|1080p WEB-DL|https://new1.filesdl.in/cloud/gGGpGJCe9f|2160p HEVC|https://new1.filesdl.in/cloud/gknTv7ajqu|2160p WEB-DL|https://new1.filesdl.in/cloud/kWMjeIJMM7",
-      "size": "2.79 GB",
-      "size_gb": 2.79,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Korean Kanakaraju (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/JTgmp2Upfv",
@@ -4149,23 +4170,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/JMElqxf4R8|720p HEVC|https://new1.filesdl.in/cloud/VCZB8SZ7RV|720p HD|https://new1.filesdl.in/cloud/JRqXYmOvWW|1080p HD|https://new1.filesdl.in/cloud/PsCnKiWAbR",
       "size": "2.62 GB",
       "size_gb": 2.62,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Srirastu Subhamastu (Jabardast Aashiq 3) (2016) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/CQ2tTrmM9V",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5747.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/592PsRVkCZ|720p HEVC|https://new1.filesdl.in/cloud/RXFmurotT1|720p HD|https://new1.filesdl.in/cloud/gWhzjNOp25|1080p HD|https://new1.filesdl.in/cloud/CQ2tTrmM9V|1080p WEB-DL|https://new1.filesdl.in/cloud/VcsTejqQ9A",
-      "size": "2.77 GB",
-      "size_gb": 2.77,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -4616,6 +4620,23 @@
       ]
     },
     {
+      "title": "Ek Anjaan Rishtey Ka Guilt 5 S01 (2026) Hindi Completed Web Series HEVC ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/H09Z3B87nS",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5726.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/1HeKOwRTyj|720p HEVC|https://new1.filesdl.in/cloud/v94QEo6gNx|1080p HEVC|https://new1.filesdl.in/cloud/H09Z3B87nS|2160p HD|https://new1.filesdl.in/cloud/8nWteRMTig",
+      "size": "1.63 GB",
+      "size_gb": 1.63,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "King of Prison (2020) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/k0BGMtrwiP",
@@ -4891,23 +4912,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/fxFtTdq5sh|720p HEVC|https://new1.filesdl.in/cloud/qlDrG1e9Fb|720p HD|https://new1.filesdl.in/cloud/NPWdRQsSqf|1080p HD|https://new1.filesdl.in/cloud/jfBuFZrMKD|2160p WEB-DL|https://new1.filesdl.in/cloud/jhuXai4oR5",
       "size": "3.21 GB",
       "size_gb": 3.21,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Chennai Love Story (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/LjYZTAbRyK",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5670.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/BQsYcnJiLC|720p HEVC|https://new1.filesdl.in/cloud/yjuqn2drWS|720p HD|https://new1.filesdl.in/cloud/ldRBsr2Obj|1080p HD|https://new1.filesdl.in/cloud/LjYZTAbRyK|1080p WEB-DL|https://new1.filesdl.in/cloud/dCz3UXAHYh|2160p WEB-DL|https://new1.filesdl.in/cloud/2AE7iIu4ps",
-      "size": "3.55 GB",
-      "size_gb": 3.55,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -5583,23 +5587,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/IuzSRxM1BG|720p HEVC|https://new1.filesdl.in/cloud/hDZPeNzmCc|720p HD|https://new1.filesdl.in/cloud/lPto3L2vpD|1080p HD|https://new1.filesdl.in/cloud/Uz6wC8Ma0J|1080p WEB-DL|https://new1.filesdl.in/cloud/9Blek0aQz2",
       "size": "2.66 GB",
       "size_gb": 2.66,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Cocktail 2 (2026) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/2VAfzGksnB",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5615.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/PrOifNk4Ku|720p HEVC|https://new1.filesdl.in/cloud/aZvUePuDn3|720p HD|https://new1.filesdl.in/cloud/jZU0isTVEd|1080p HD|https://new1.filesdl.in/cloud/2VAfzGksnB|1080p WEB-DL|https://new1.filesdl.in/cloud/Nt8X0r9Du5|2160p HEVC|https://new1.filesdl.in/cloud/NwzuQZcW7O|2160p WEB-DL|https://new1.filesdl.in/cloud/ZoeJMijUCD",
-      "size": "2.97 GB",
-      "size_gb": 2.97,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -6373,6 +6360,23 @@
       ]
     },
     {
+      "title": "The Notebook (2004) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/Qhq7jlf8MY",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5715.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/sAQqFLjpvG|720p HEVC|https://new1.filesdl.in/cloud/IvqudD2GlQ|720p HD|https://new1.filesdl.in/cloud/EySoic87xf|1080p HD|https://new1.filesdl.in/cloud/Qhq7jlf8MY|1080p UHD|https://new1.filesdl.in/cloud/2QU7Iple1x",
+      "size": "2.53 GB",
+      "size_gb": 2.53,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Bicchoo Ka Khel S01 (2020) Hindi Completed Web Series HEVC ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/CEGP9dkIBA",
@@ -7065,6 +7069,23 @@
       ]
     },
     {
+      "title": "Kingsman The Secret Service (2014) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/uyKsUIgOPX",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5636.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/KzP7HJtZVL|720p HEVC|https://new1.filesdl.in/cloud/LfmWs46JhF|720p HD|https://new1.filesdl.in/cloud/XYa3BGZxu1|1080p HD|https://new1.filesdl.in/cloud/uyKsUIgOPX|1080p UHD|https://new1.filesdl.in/cloud/GAafW5lrkD",
+      "size": "2.72 GB",
+      "size_gb": 2.72,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Honey Bunch (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/Dx4VNFh6ZW",
@@ -7292,6 +7313,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/9RvXluzc1m|720p HEVC|https://new1.filesdl.in/cloud/6XjEc9K7DH|720p HD|https://new1.filesdl.in/cloud/vZhzX04nrF|1080p HD|https://new1.filesdl.in/cloud/WAZIHwz2ns|2160p HEVC|https://new1.filesdl.in/cloud/v8kp4ImFgR",
       "size": "2.35 GB",
       "size_gb": 2.35,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Drishyam 3 (2026) (Hindi HQ + Malayalam) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/JXShrF8qIH",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5310.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/xlS8AGLK9y|720p HEVC|https://new1.filesdl.in/cloud/6G5veOFI4P|720p HEVC 10bit|https://new1.filesdl.in/cloud/EX6puZSOkl|720p HD|https://new1.filesdl.in/cloud/rieKzx1FAm|1080p HEVC 10bit|https://new1.filesdl.in/cloud/JXShrF8qIH|1080p HD|https://new1.filesdl.in/cloud/2BJGVLYMeN|2160p HEVC|https://new1.filesdl.in/cloud/Fnpe1y6t5K|2160p WEB-DL|https://new1.filesdl.in/cloud/1LowqXu9cP",
+      "size": "",
+      "size_gb": 0.0,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8385,8 +8423,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/KihQLc6IuW",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5227.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/xcPBNatsEH|720p HEVC|https://new1.filesdl.in/cloud/eYfa5uQpiz|720p HD|https://new1.filesdl.in/cloud/DwyidNbkH5|1080p HEVC|https://new1.filesdl.in/cloud/KihQLc6IuW|1080p HD|https://new1.filesdl.in/cloud/OUFPayt4Nx|2160p HEVC|https://new1.filesdl.in/cloud/vGHCUa9V4Z|2160p WEB-DL|https://new1.filesdl.in/cloud/NEyO3QKhnI",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.05 GB",
+      "size_gb": 2.05,
       "status": "missing_fsl",
       "available_servers": [
         "Pixeldrain",
@@ -8417,8 +8455,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/ASaRUcFQyp",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5234.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/mMJq3Gjc9P|720p HEVC|https://new1.filesdl.in/cloud/s6cDKn8rJH|720p HEVC 10bit|https://new1.filesdl.in/cloud/Pq2mB16F0f|720p HD|https://new1.filesdl.in/cloud/Kvf93tDIpl|1080p HEVC|https://new1.filesdl.in/cloud/ASaRUcFQyp|1080p HD|https://new1.filesdl.in/cloud/7DxLvcHAsj|1080p WEB-DL|https://new1.filesdl.in/cloud/ea3RsmbPlf",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.24 GB",
+      "size_gb": 2.24,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8433,8 +8471,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/kLvh28QITW",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5232.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/wcodjFs4g6|720p HEVC|https://new1.filesdl.in/cloud/w68UvjaITM|720p HD|https://new1.filesdl.in/cloud/zMobBeKkJu|1080p HEVC|https://new1.filesdl.in/cloud/kLvh28QITW|1080p HD|https://new1.filesdl.in/cloud/AHi6mGMueK|2160p WEB-DL|https://new1.filesdl.in/cloud/dhqzLcw5D4",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "1.69 GB",
+      "size_gb": 1.69,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8516,8 +8554,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/Fqojwn6lAP",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5225.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Be02DdCQOf|720p HEVC|https://new1.filesdl.in/cloud/oBTaOnCXih|720p HD|https://new1.filesdl.in/cloud/AuyBnGQKEe|1080p HEVC|https://new1.filesdl.in/cloud/Fqojwn6lAP|1080p HD|https://new1.filesdl.in/cloud/YxvFm017pS|2160p WEB-DL|https://new1.filesdl.in/cloud/w3Bb4a5kd0",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.04 GB",
+      "size_gb": 2.04,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8702,8 +8740,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/obGRB6T9rI",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5215.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/5g97t0fzGr|720p HEVC|https://new1.filesdl.in/cloud/uhowZJ4Mrd|720p HEVC 10bit|https://new1.filesdl.in/cloud/gj6hpfcl8k|720p HD|https://new1.filesdl.in/cloud/TPBWFrYlLV|1080p HEVC 10bit|https://new1.filesdl.in/cloud/obGRB6T9rI|1080p HD|https://new1.filesdl.in/cloud/Vdby1j26v0|2160p WEB-DL|https://new1.filesdl.in/cloud/6ga4YJT7ld",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "1.98 GB",
+      "size_gb": 1.98,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8718,8 +8756,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/fzFgYHrTUE",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5216.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/N0ChqaFBDn|720p HEVC|https://new1.filesdl.in/cloud/nISsie943q|720p HD|https://new1.filesdl.in/cloud/gsT8LuW2eB|1080p HEVC|https://new1.filesdl.in/cloud/fzFgYHrTUE|1080p HD|https://new1.filesdl.in/cloud/vBxQYp9Ph0|2160p WEB-DL|https://new1.filesdl.in/cloud/gbrec6SUaM",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.06 GB",
+      "size_gb": 2.06,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8868,8 +8906,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/HFdM0xztgc",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5208.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/nZkGRjFDMp|720p HEVC|https://new1.filesdl.in/cloud/9U6FVGCwLH|720p HD|https://new1.filesdl.in/cloud/6UV279BAwM|1080p HEVC|https://new1.filesdl.in/cloud/HFdM0xztgc|1080p HD|https://new1.filesdl.in/cloud/huLvogNfqR|2160p HEVC|https://new1.filesdl.in/cloud/l6T4G3RSck|2160p WEB-DL|https://new1.filesdl.in/cloud/rNtAD4PEwf",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.13 GB",
+      "size_gb": 2.13,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8884,8 +8922,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/6538UNTVtd",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5207.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/7pscT0FrMg|720p HEVC|https://new1.filesdl.in/cloud/nv4zZhGDsl|720p HEVC 10bit|https://new1.filesdl.in/cloud/wTeCsfiaRl|720p HD|https://new1.filesdl.in/cloud/UvNbpJRjSq|1080p HEVC 10bit|https://new1.filesdl.in/cloud/6538UNTVtd|1080p HD|https://new1.filesdl.in/cloud/P9SEDtGTnk|2160p WEB-DL|https://new1.filesdl.in/cloud/mqK8bMCIFe",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.02 GB",
+      "size_gb": 2.02,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8917,8 +8955,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/lpAk38FQVS",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5205.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Q0wKHTer4I|720p HEVC|https://new1.filesdl.in/cloud/yHUB6wkiQr|720p HEVC 10bit|https://new1.filesdl.in/cloud/7SsaFq5A0v|720p HD|https://new1.filesdl.in/cloud/R1zFiHxgQ2|1080p HEVC 10bit|https://new1.filesdl.in/cloud/lpAk38FQVS|1080p HD|https://new1.filesdl.in/cloud/MtDbfBVTGc|2160p WEB-DL|https://new1.filesdl.in/cloud/IhcUe1J5SQ",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.06 GB",
+      "size_gb": 2.06,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8933,8 +8971,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/50oA2KqCpd",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5204.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/sPpdtMDSy5|720p HEVC|https://new1.filesdl.in/cloud/rH0ot1XE9I|720p HEVC 10bit|https://new1.filesdl.in/cloud/nZztJV1B5E|720p HD|https://new1.filesdl.in/cloud/XIvRDHitr2|1080p HEVC 10bit|https://new1.filesdl.in/cloud/50oA2KqCpd|1080p HD|https://new1.filesdl.in/cloud/gOKaGVBIsQ|2160p WEB-DL|https://new1.filesdl.in/cloud/XktpHBvToF",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.14 GB",
+      "size_gb": 2.14,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -8948,8 +8986,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/oXcPDRd2C8",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5203.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/0Xm1NnRJoz|720p HEVC|https://new1.filesdl.in/cloud/1AZ8lKGRtS|720p HEVC 10bit|https://new1.filesdl.in/cloud/0ypdINngBl|720p HD|https://new1.filesdl.in/cloud/cg70EBrdNx|1080p HEVC 10bit|https://new1.filesdl.in/cloud/oXcPDRd2C8|1080p HD|https://new1.filesdl.in/cloud/DLNHtRA2Cc|2160p WEB-DL|https://new1.filesdl.in/cloud/qM15OcvtXA",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.10 GB",
+      "size_gb": 2.1,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -9270,8 +9308,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/GPKlFXm0cd",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5182.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/H9t7lbjJch|720p HEVC|https://new1.filesdl.in/cloud/vuK7ByZj8q|720p HD|https://new1.filesdl.in/cloud/lcEpmOVS9P|1080p HEVC|https://new1.filesdl.in/cloud/GPKlFXm0cd|1080p HD|https://new1.filesdl.in/cloud/BA1Qacu7dU",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.39 GB",
+      "size_gb": 2.39,
       "status": "missing_fsl",
       "available_servers": [
         "Pixeldrain",
@@ -10642,6 +10680,22 @@
       ]
     },
     {
+      "title": "Dhurandhar 2 - The Revenge (2026) Bollywood Hindi Movie HD ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/1NE40Ixu5w",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5088.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/6JWC5SZVb8|720p HEVC|https://new1.filesdl.in/cloud/hFigumLa6E|720p HD|https://new1.filesdl.in/cloud/mdQbDxZ36P|720p WEB-DL|https://new6.filesdl.top/cloud/BN1boyhkRM|1080p HEVC|https://new1.filesdl.in/cloud/1NE40Ixu5w|1080p HD|https://new1.filesdl.in/cloud/0NbyEGv5pt|1080p WEB-DL|https://new1.filesdl.in/cloud/zHX0rWPUwD|2160p HEVC|https://new1.filesdl.in/cloud/ytAvLzHuoM|2160p WEB-DL|https://new1.filesdl.in/cloud/rc3sOMExAL",
+      "size": "3.29 GB",
+      "size_gb": 3.29,
+      "status": "missing_fsl",
+      "available_servers": [
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Off Campus S01 (Hindi + English) Dual Audio Completed Web Series HEVC ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/E1eysmKzix",
@@ -10744,8 +10798,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/69NzCKuJS7",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5082.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/IyMpz97Pjb|720p HEVC|https://new1.filesdl.in/cloud/f2TEZzLYb1|720p HD|https://new1.filesdl.in/cloud/W6uH7ZbXwt|1080p HEVC|https://new1.filesdl.in/cloud/69NzCKuJS7|1080p HD|https://new1.filesdl.in/cloud/KlkfdORxZA",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.42 GB",
+      "size_gb": 2.42,
       "status": "missing_fsl",
       "available_servers": [
         "Pixeldrain",
@@ -11032,8 +11086,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/LVzKPrIQ5u",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5063.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/BohCxbdHwi|720p HEVC|https://new1.filesdl.in/cloud/3X625oHtMi|720p HD|https://new1.filesdl.in/cloud/iSQ1TEXqyL|1080p HEVC|https://new1.filesdl.in/cloud/LVzKPrIQ5u|1080p HD|https://new1.filesdl.in/cloud/DeFYqN24uO|2160p HEVC|https://new1.filesdl.in/cloud/NfQZyIvszX",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "2.35 GB",
+      "size_gb": 2.35,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -11969,6 +12023,23 @@
       ]
     },
     {
+      "title": "Youth (2026) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/vTRw03fG7J",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_5008.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/zlX6v1eDFO|720p HEVC|https://new1.filesdl.in/cloud/KcMWR53mCT|720p HD|https://new1.filesdl.in/cloud/ZmNDLeUISY|1080p HD|https://new1.filesdl.in/cloud/vTRw03fG7J|2160p HEVC|https://new1.filesdl.in/cloud/i4dolwasxI|2160p WEB-DL|https://new1.filesdl.in/cloud/E9fM1JgzZj",
+      "size": "2.84 GB",
+      "size_gb": 2.84,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Toaster (2026) Bollywood Hindi Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/iDV62lgBkc",
@@ -12900,23 +12971,6 @@
       ]
     },
     {
-      "title": "Sampradayaini Suppini Suddapusaani (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/xiBPNA8pLg",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4957.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/gJTPtAxCNc|720p HEVC|https://new1.filesdl.in/cloud/qkCBsJXlop|720p HD|https://new1.filesdl.in/cloud/ORQg90JZaW|1080p HD|https://new1.filesdl.in/cloud/xiBPNA8pLg|1080p WEB-DL|https://new1.filesdl.in/cloud/CxAsgoTnGD",
-      "size": "2.94 GB",
-      "size_gb": 2.94,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Bhabhiji Ghar Par Hain Fun On The Run (2026) Bollywood Hindi Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/kVQ6XnfyKo",
@@ -13756,6 +13810,23 @@
       ]
     },
     {
+      "title": "Hidden Figures (2016) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/YVr0Nstwhg",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4905.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/7mECeB1MLg|720p HEVC|https://new1.filesdl.in/cloud/WoeQudji6V|720p HD|https://new1.filesdl.in/cloud/ZSig1b3tM2|1080p HD|https://new1.filesdl.in/cloud/YVr0Nstwhg",
+      "size": "2.67 GB",
+      "size_gb": 2.67,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "GOAT (2026) (Hindi + English) Dual Audio Animated Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/BLbisdgyV0",
@@ -13968,22 +14039,6 @@
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
-        "GDFlix",
-        "GoFile"
-      ]
-    },
-    {
-      "title": "Border 2 (2026) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/0eTAmKLxNW",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4890.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/aNbyipgfh7|720p HEVC|https://new1.filesdl.in/cloud/g7OfoZXtBb|720p HD|https://new1.filesdl.in/cloud/8sqdwZvoi1|1080p HEVC|https://new1.filesdl.in/cloud/0eTAmKLxNW|1080p HD|https://new1.filesdl.in/cloud/P8fdocINyl|2160p HEVC|https://new1.filesdl.in/cloud/gFG7t14r6b|2160p WEB-DL|https://new1.filesdl.in/cloud/Y0lBO3hfHs",
-      "size": "",
-      "size_gb": 0.0,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
         "GDFlix",
         "GoFile"
       ]
@@ -14643,6 +14698,22 @@
       ]
     },
     {
+      "title": "Udaan (Soorarai Pottru) (2020) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/TSJE1CNeAH",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4846.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/MPb0LdzaoG|720p HEVC|https://new1.filesdl.in/cloud/25uI7TgzCj|720p HD|https://new1.filesdl.in/cloud/tF60a75bkR|1080p HEVC|https://new1.filesdl.in/cloud/TSJE1CNeAH|1080p HD|https://new1.filesdl.in/cloud/d2KG4i1sDT|2160p HEVC|https://new1.filesdl.in/cloud/aQdyErHO96|2160p WEB-DL|https://new1.filesdl.in/cloud/ohMKmONz7R",
+      "size": "",
+      "size_gb": 0.0,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile"
+      ]
+    },
+    {
       "title": "The Bad Guys Reign of Chaos (2019) (Hindi + Korean) Dual Audio Hollywood Movie BluRay HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/0yP2GRTAmQ",
@@ -14770,23 +14841,6 @@
       "size_gb": 3.42,
       "status": "missing_fsl",
       "available_servers": [
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "War Machine (2026) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/6WvLq3EDn8",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4837.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Sctyp0Tu1V|720p HEVC|https://new1.filesdl.in/cloud/NLZeydRO0W|720p HD|https://new1.filesdl.in/cloud/rGKSxmLMbv|1080p HD|https://new1.filesdl.in/cloud/6WvLq3EDn8",
-      "size": "2.61 GB",
-      "size_gb": 2.61,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
         "Pixeldrain",
         "GDFlix",
         "GoFile",
@@ -16261,22 +16315,6 @@
       ]
     },
     {
-      "title": "Mana ShankaraVaraPrasad Garu (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/V9byQ8Xmoq",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4747.png?dl1",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/BohVyNgrnT|720p HEVC|https://new1.filesdl.in/cloud/MEQW8LN0om|720p HD|https://new1.filesdl.in/cloud/IkDuvCZBYT|1080p HEVC|https://new1.filesdl.in/cloud/V9byQ8Xmoq|1080p HD|https://new1.filesdl.in/cloud/PAJdeKFxLB|2160p HEVC|https://new1.filesdl.in/cloud/x5kCQHUBmj",
-      "size": "",
-      "size_gb": 0.0,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile"
-      ]
-    },
-    {
       "title": "Primate (2025) (Hindi + English) Dual Audio Hollywood Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/FgHbqm16a5",
@@ -16742,21 +16780,6 @@
         "GDFlix",
         "GoFile",
         "Drivenext"
-      ]
-    },
-    {
-      "title": "Dhurandhar (2025) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/PnwT2AY7H9",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4717.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/IJXN0c8Qk4|720p HEVC|https://new1.filesdl.in/cloud/h2ObBVlf65|720p HD|https://new1.filesdl.in/cloud/GfJ6DSdxV5|1080p HEVC|https://new1.filesdl.in/cloud/PnwT2AY7H9|1080p HD|https://new1.filesdl.in/cloud/WYMKm75AJl|2160p HEVC|https://new1.filesdl.in/cloud/emSgLON0q9|2160p WEB-DL|https://new1.filesdl.in/cloud/2zEoNSdRgY",
-      "size": "",
-      "size_gb": 0.0,
-      "status": "missing_fsl",
-      "available_servers": [
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile"
       ]
     },
     {
@@ -17231,6 +17254,22 @@
       ]
     },
     {
+      "title": "Tere Ishk Mein (2025) Bollywood Hindi Movie HD ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/W7MT6Sdct4",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4686.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/fCIZjod50W|720p HEVC|https://new1.filesdl.in/cloud/hZmBP5TVNo|720p HD|https://new1.filesdl.in/cloud/dIiJpK60Gl|1080p HEVC|https://new1.filesdl.in/cloud/W7MT6Sdct4|1080p HD|https://new1.filesdl.in/cloud/2CRUPyJzOk|2160p HEVC|https://new1.filesdl.in/cloud/4DH2SqdTFX|2160p WEB-DL|https://new1.filesdl.in/cloud/sKXMd7z9PL",
+      "size": "",
+      "size_gb": 0.0,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile"
+      ]
+    },
+    {
       "title": "Cheekatilo (2026) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/qFihzKjDGw",
@@ -17355,6 +17394,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/mSilv39VR1|720p HEVC|https://new1.filesdl.in/cloud/xCK3yRQ8k6|720p HD|https://new1.filesdl.in/cloud/y92b3CmVrp|1080p HD|https://new1.filesdl.in/cloud/Sp3BYlxT5r",
       "size": "2.89 GB",
       "size_gb": 2.89,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Rockstar (2011) Bollywood Hindi Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/K0EBS95tD2",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4677.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/SxD9JQeGcZ|720p HEVC|https://new1.filesdl.in/cloud/rAFpGvYMuQ|720p HD|https://new1.filesdl.in/cloud/sYDQIdFy4C|1080p HD|https://new1.filesdl.in/cloud/K0EBS95tD2|1080p UHD|https://new1.filesdl.in/cloud/UbgKfGOvA2",
+      "size": "3.14 GB",
+      "size_gb": 3.14,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -18879,6 +18935,22 @@
         "Pixeldrain",
         "GDFlix",
         "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "The Amazing Spider-Man (2012) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/tXOUMplS3H",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4586.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/bYxuLgo8lX|720p HEVC|https://new1.filesdl.in/cloud/pG3jo6IZ0t|720p HD|https://new1.filesdl.in/cloud/oNMifFw64z|1080p HD|https://new1.filesdl.in/cloud/tXOUMplS3H|2160p HEVC|https://new1.filesdl.in/cloud/8ziWxZEeN2",
+      "size": "2.97 GB",
+      "size_gb": 2.97,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
         "Drivenext"
       ]
     },
@@ -21102,23 +21174,6 @@
       ]
     },
     {
-      "title": "Bhagam Bhag (2006) Bollywood Hindi Movie BluRay HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/LtjKwERzS5",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4441.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/YoU2GLzvE5|720p HEVC|https://new1.filesdl.in/cloud/P8i9BdowvN|720p HD|https://new1.filesdl.in/cloud/exEwDfyp9A|1080p HD|https://new1.filesdl.in/cloud/LtjKwERzS5",
-      "size": "3.15 GB",
-      "size_gb": 3.15,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Dil Chahta Hai (2001) Bollywood Hindi Movie BluRay HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/K3vqJZd4In",
@@ -21501,6 +21556,23 @@
         "FuckingFast",
         "Pixeldrain",
         "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Gully Boy (2019) Bollywood Hindi Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/D5S8BjpvhY",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4415.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/FyBUrsiuP1|720p HEVC|https://new1.filesdl.in/cloud/4y1PYVMKvw|720p HD|https://new1.filesdl.in/cloud/rGDKlc2tBs|1080p HD|https://new1.filesdl.in/cloud/D5S8BjpvhY|1080p UHD|https://new1.filesdl.in/cloud/wAChnMkjuT",
+      "size": "3.05 GB",
+      "size_gb": 3.05,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
         "Drivenext"
       ]
     },
@@ -22280,22 +22352,6 @@
       ]
     },
     {
-      "title": "Dude (2025) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/PXvQxwa4Cl",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4368.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/zyHbAxsQEj|720p HEVC|https://new1.filesdl.in/cloud/2OVT6pmKgy|720p HD|https://new1.filesdl.in/cloud/iDQR8P7bOt|1080p HEVC 10bit|https://new1.filesdl.in/cloud/PXvQxwa4Cl|1080p HD|https://new1.filesdl.in/cloud/YAcVkHIRrd|2160p HEVC|https://new1.filesdl.in/cloud/nxkaAZrKie",
-      "size": "",
-      "size_gb": 0.0,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile"
-      ]
-    },
-    {
       "title": "Telusu Kada (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HEVC 10bit",
       "cloud_url": "https://new1.filesdl.in/cloud/WmReX0dMuf",
@@ -22589,23 +22645,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/LZrxnQ6eai|720p HEVC|https://new1.filesdl.in/cloud/Efkw2N481q|720p HD|https://new1.filesdl.in/cloud/4VoJbtLm9y|1080p HD|https://new1.filesdl.in/cloud/wJP0MgIahj",
       "size": "2.58 GB",
       "size_gb": 2.58,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Mirai (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/ry8M2hnWcP",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4348.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/B4ySpC5ERk|720p HEVC|https://new1.filesdl.in/cloud/3PkstRewar|720p HD|https://new1.filesdl.in/cloud/oIGQYPWXUt|1080p HD|https://new1.filesdl.in/cloud/ry8M2hnWcP|2160p HEVC|https://new1.filesdl.in/cloud/zlW7i9E63I",
-      "size": "3.26 GB",
-      "size_gb": 3.26,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -23211,8 +23250,8 @@
       "cloud_url": "https://new1.filesdl.in/cloud/dxVRFGX0gH",
       "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4306.png",
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/d4X1UmWG9x|720p HEVC|https://new1.filesdl.in/cloud/Gaz7XSQPJu|720p HD|https://new1.filesdl.in/cloud/G4AHmuUyz3|1080p HEVC|https://new1.filesdl.in/cloud/dxVRFGX0gH|1080p HD|https://new1.filesdl.in/cloud/nhzOoK4Cja|2160p HEVC|https://new1.filesdl.in/cloud/HhWtE7uGK8",
-      "size": "",
-      "size_gb": 0.0,
+      "size": "1.77 GB",
+      "size_gb": 1.77,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -24068,23 +24107,6 @@
       ]
     },
     {
-      "title": "Son of Sardaar 2 (2025) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/D3czTGsiZx",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4254.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/qxXcUnhj3t|720p HEVC|https://new1.filesdl.in/cloud/lpgsnhkD5M|720p HD|https://new1.filesdl.in/cloud/klB64n5LaA|1080p HD|https://new1.filesdl.in/cloud/D3czTGsiZx|2160p HEVC|https://new1.filesdl.in/cloud/mXKT2CwsJM",
-      "size": "2.85 GB",
-      "size_gb": 2.85,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Dhadak 2 (2025) Bollywood Hindi Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/KVBtX2HvsI",
@@ -24852,6 +24874,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/jI9oeyW6H3|720p HEVC|https://new1.filesdl.in/cloud/Npj51se9nQ|720p HD|https://new1.filesdl.in/cloud/VzLeB3Q2EH|1080p HD|https://new1.filesdl.in/cloud/L8xIlBmFbT",
       "size": "2.56 GB",
       "size_gb": 2.56,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Baaghi (2016) Bollywood Hindi Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/vSFzJaEqWM",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4208.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Ke9wt7oHCX|720p HEVC|https://new1.filesdl.in/cloud/W7fTrZc1db|720p HD|https://new1.filesdl.in/cloud/Lvu6JmE1zj|1080p HD|https://new1.filesdl.in/cloud/vSFzJaEqWM",
+      "size": "2.55 GB",
+      "size_gb": 2.55,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -26849,22 +26888,6 @@
       ]
     },
     {
-      "title": "Gutar Gu S03 (2025) Hindi Completed Web Series HEVC ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/Qfo5atGer2",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4111.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/pmefaXHs61|720p HEVC|https://new1.filesdl.in/cloud/DKMOgcUHLY|1080p HEVC|https://new1.filesdl.in/cloud/Qfo5atGer2",
-      "size": "1.92 GB",
-      "size_gb": 1.92,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Gyeongseong Creature S02 (2024) (Hindi + English) Dual Audio Completed Web Series HEVC ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/U3FsVvg2hG",
@@ -27459,23 +27482,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/PFfweiZNkL|720p HEVC|https://new1.filesdl.in/cloud/8h27Tqwyb4|1080p HEVC|https://new1.filesdl.in/cloud/3UJXLWenmK",
       "size": "3.62 GB",
       "size_gb": 3.62,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Vikings S06 (2019) (Hindi + English) Dual Audio Completed Web Series BluRay HEVC ESub [Ep.11-15]",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/iXLaefWAIx",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4078.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/XjWYOGVIBK|720p HEVC|https://new1.filesdl.in/cloud/FTBG6lIXWb|1080p HEVC|https://new1.filesdl.in/cloud/iXLaefWAIx",
-      "size": "3.51 GB",
-      "size_gb": 3.51,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -28850,6 +28856,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/HPYIsMQ7GA|720p HEVC|https://new1.filesdl.in/cloud/9VD8geLjPv|1080p HEVC|https://new1.filesdl.in/cloud/KDprXESoOY",
       "size": "5.22 GB",
       "size_gb": 5.22,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Bubblegum (2023) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/D8l6gW0jXv",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_4020.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/pklUK6V9Gf|720p HEVC|https://new1.filesdl.in/cloud/EC5epb6luG|720p HD|https://new1.filesdl.in/cloud/2dqkfslMUh|1080p HD|https://new1.filesdl.in/cloud/D8l6gW0jXv",
+      "size": "2.63 GB",
+      "size_gb": 2.63,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -32325,22 +32348,6 @@
       ]
     },
     {
-      "title": "Prey (2022) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/8BngbElPhA",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3816.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/zjacAwCpND|720p HD|https://new1.filesdl.in/cloud/nVOM8BreaA|1080p HD|https://new1.filesdl.in/cloud/8BngbElPhA",
-      "size": "2.22 GB",
-      "size_gb": 2.22,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Captain America - Brave New World (2025) (Hindi + English) Dual Audio MCU Movie HD",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/1raJmEHpWL",
@@ -32603,6 +32610,23 @@
       "qualities": "720p HEVC|https://new1.filesdl.in/cloud/ab4eMKpv6c|720p HD|https://new1.filesdl.in/cloud/UgdxlybMNQ|1080p HD|https://new1.filesdl.in/cloud/Yjnl8e7Lyc",
       "size": "1.46 GB",
       "size_gb": 1.46,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "John Wick (2014) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/AFdluJMzwg",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3799.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/4eJPGv6IQh|720p HEVC|https://new1.filesdl.in/cloud/E4Jl9ZQP3O|720p HD|https://new1.filesdl.in/cloud/usO5qcvrCR|1080p HD|https://new1.filesdl.in/cloud/AFdluJMzwg|2160p HEVC|https://new1.filesdl.in/cloud/mZCGU49jxg",
+      "size": "2.13 GB",
+      "size_gb": 2.13,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -33596,23 +33620,6 @@
       ]
     },
     {
-      "title": "Dragon (2025) (Hindi + Tamil) Daul Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/yuqfW7SUBF",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3739.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/8DZTfOhFkE|720p HEVC|https://new1.filesdl.in/cloud/GHflP1FDJV|720p HD|https://new1.filesdl.in/cloud/k6XO8etsR3|1080p HD|https://new1.filesdl.in/cloud/yuqfW7SUBF|2160p HEVC|https://new1.filesdl.in/cloud/Bj3F4QdKtP",
-      "size": "3.01 GB",
-      "size_gb": 3.01,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Khakee - The Bengal Chapter S01 (2025) Hindi Completed Web Series HEVC ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/yb9kZtKiPr",
@@ -34035,23 +34042,6 @@
       ]
     },
     {
-      "title": "Fateh (2025) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/FS8nM64Ve0",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3712.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/dKJ40h7z31|720p HEVC|https://new1.filesdl.in/cloud/WJdQXh7HrP|720p HD|https://new1.filesdl.in/cloud/mbka0YT2FG|1080p HD|https://new1.filesdl.in/cloud/FS8nM64Ve0|2160p HEVC|https://new1.filesdl.in/cloud/WpoEjkr0xI",
-      "size": "2.52 GB",
-      "size_gb": 2.52,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Thandel (2025) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/EhnclYKJMI",
@@ -34348,23 +34338,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/ganmBRNVyC|720p HEVC|https://new1.filesdl.in/cloud/SCI03zXLc9|1080p HEVC|https://new1.filesdl.in/cloud/6dnKgUBl7S",
       "size": "1.95 GB",
       "size_gb": 1.95,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Max (2024) (Hindi HQ + Kannada) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/r9IONf8Azw",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3694.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/4cL2owqDZ7|720p HEVC|https://new1.filesdl.in/cloud/7CzFK4x0s2|720p HD|https://new1.filesdl.in/cloud/OGkdoFugvn|1080p HD|https://new1.filesdl.in/cloud/r9IONf8Azw",
-      "size": "2.38 GB",
-      "size_gb": 2.38,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -38125,6 +38098,23 @@
       ]
     },
     {
+      "title": "Deadpool And Wolverine (2024) (Hindi + English) Dual Audio MCU Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/KxcHuXd0JcWDMZr",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3468.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/IbsX6dLQ45|720p HEVC|https://new1.filesdl.in/cloud/yiyay5M4VgPIMzH|720p HD|https://new1.filesdl.in/cloud/8sEphQgLuiT1yLo|1080p HD|https://new1.filesdl.in/cloud/KxcHuXd0JcWDMZr|2160p HEVC|https://new1.filesdl.in/cloud/LBMxSrEXDG",
+      "size": "2.59 GB",
+      "size_gb": 2.59,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Sangathamizhan (2019) (Hindi + Tamil) Dual Audio South UnCut Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/OHPQ9CaLki",
@@ -38153,23 +38143,6 @@
         "FuckingFast",
         "Pixeldrain",
         "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Vettaiyan (2024) (Hindi + Tamil) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/uhmN0i6pYfdhAiv",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3464.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/giS9TiZ8G36RBSA|720p HEVC|https://new1.filesdl.in/cloud/z9hjJ1PFASmMDc5|720p HD|https://new1.filesdl.in/cloud/CkEAZLn4zPUu5e3|1080p HD|https://new1.filesdl.in/cloud/uhmN0i6pYfdhAiv|2160p HEVC|https://new1.filesdl.in/cloud/m0attZQLRRErAIO",
-      "size": "3.25 GB",
-      "size_gb": 3.25,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
         "Drivenext"
       ]
     },
@@ -40337,22 +40310,6 @@
       ]
     },
     {
-      "title": "Evil Dead Rise (2023) (Hindi + English) Dual Audio Movie BluRay HD ESub",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/FdZgAx0f5l",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3336.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/rE9JV48bjApC3e5|720p HEVC 10bit|https://new1.filesdl.in/cloud/ROr38a25nT|720p HD|https://new1.filesdl.in/cloud/0Zib8ygbvErNGxI|1080p HEVC 10bit|https://new1.filesdl.in/cloud/FdZgAx0f5l|1080p HD|https://new1.filesdl.in/cloud/jvWwusqbPvHRg0J|2160p HEVC|https://new1.filesdl.in/cloud/Hq1IGz2LVt",
-      "size": "1.24 GB",
-      "size_gb": 1.24,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Ratham (2018) (Hindi + Telugu) Dual Audio UnCut Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/ifAF5wg2TK",
@@ -40447,22 +40404,6 @@
         "FuckingFast",
         "Pixeldrain",
         "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Laila Majnu (2018) Bollywood Hindi Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/gTrMvCd4j1",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3329.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/IrMiF2xlou|720p HEVC|https://new1.filesdl.in/cloud/PkdwxX8uv1|720p HD|https://new1.filesdl.in/cloud/SrzvuVcO32|1080p HD|https://new1.filesdl.in/cloud/gTrMvCd4j1|1080p WEB-DL|https://new1.filesdl.in/cloud/kGxLtVgXqW",
-      "size": "2.72 GB",
-      "size_gb": 2.72,
-      "status": "missing_fsl",
-      "available_servers": [
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
         "Drivenext"
       ]
     },
@@ -40934,6 +40875,23 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/fHwH88m2zAKgvf3|720p HEVC|https://new1.filesdl.in/cloud/8OHisY3kZzKLCnp|720p HD|https://new1.filesdl.in/cloud/E0Wm6LNh32tOcN8|1080p HD|https://new1.filesdl.in/cloud/drF9JnIcrAM9K3N|1080p UHD|https://new1.filesdl.in/cloud/jJKGh0ftu5",
       "size": "3.35 GB",
       "size_gb": 3.35,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Tholi Prema (2018) (Hindi + Telugu) Dual Audio UnCut Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/2WM0Rqxc5A",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3299.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/BNTAaqFU24|720p HEVC|https://new1.filesdl.in/cloud/LqdvH5XCrD|720p HD|https://new1.filesdl.in/cloud/dD7V6ysXvI|1080p HD|https://new1.filesdl.in/cloud/2WM0Rqxc5A",
+      "size": "2.63 GB",
+      "size_gb": 2.63,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -41437,23 +41395,6 @@
       ]
     },
     {
-      "title": "Mirzapur S03 (Bonus Episode) (2024) Web Series HEVC ESub",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/wAedrgiIjsuvtdg",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3270.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/VUwSzn4bIFStdFd|720p HEVC|https://new1.filesdl.in/cloud/986uGRANmwTb8jH|1080p HEVC|https://new1.filesdl.in/cloud/wAedrgiIjsuvtdg|1080p HD|https://new1.filesdl.in/cloud/yRGqh2ipWe",
-      "size": "276.16 MB",
-      "size_gb": 0.27,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Murshid S01 (2024) Hindi Completed Web Series HEVC ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/3gc50ONbne",
@@ -41697,6 +41638,22 @@
         "Pixeldrain",
         "GDFlix",
         "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Raayan (2024) (Hindi + Tamil) Dual Audio UnCut Movie HD ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/H4C9c5fekB",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3255.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Q6Fm2xKRVfIMEds|720p HEVC|https://new1.filesdl.in/cloud/yrJxe0zSQY6a4Fn|720p HEVC 10bit|https://new1.filesdl.in/cloud/8pP7SeVCBL|720p HD|https://new1.filesdl.in/cloud/QoL3PBQrK7YYJ0I|1080p HEVC|https://new1.filesdl.in/cloud/H4C9c5fekB|1080p HEVC 10bit|https://new1.filesdl.in/cloud/RELTOse4V7|1080p HD|https://new1.filesdl.in/cloud/vpm05ny7dFyoCvW|2160p HEVC|https://new1.filesdl.in/cloud/tLa0LGHSJ2dXzUo|2160p UHD|https://new1.filesdl.in/cloud/i8fvLcu6GR",
+      "size": "2.61 GB",
+      "size_gb": 2.61,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
         "Drivenext"
       ]
     },
@@ -44890,6 +44847,22 @@
       ]
     },
     {
+      "title": "Panchayat S03 (2024) Hindi Completed Web Series HEVC ESub",
+      "quality": "1080p HEVC",
+      "cloud_url": "https://new1.filesdl.in/cloud/4qhDd2MuLfbivE9",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_3053.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/nE1uFT8RQ7PhHtd|720p HEVC|https://new1.filesdl.in/cloud/I3qwwjZenifHerU|1080p HEVC|https://new1.filesdl.in/cloud/4qhDd2MuLfbivE9",
+      "size": "4.35 GB",
+      "size_gb": 4.35,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Ganapath (2024) Bollywood Hindi Movie HDTV",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/TyoM33CygjMo5Om",
@@ -46762,6 +46735,22 @@
       ]
     },
     {
+      "title": "Dune Part Two (2024) {Hindi + English} Dual Audio Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/g0KBUYSrbXZlz4G",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2935.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/rSVUnhHrCALfEeY|720p HEVC|https://new1.filesdl.in/cloud/qf1x0XdK79SsSyr|720p HD|https://new1.filesdl.in/cloud/4hshj02dkObr3Il|1080p HEVC 10bit|https://fastxyz.in/file.php?id=NzZkOXMzajhueHFvOTYx|1080p HD|https://new1.filesdl.in/cloud/g0KBUYSrbXZlz4G|2160p HD|https://new1.filesdl.in/cloud/rLZGGSkVn9l9E5f",
+      "size": "3.33 GB",
+      "size_gb": 3.33,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Parasyte The Grey S01 (2024) {Hindi + English} Dual Audio Completed Web Series HEVC ESub",
       "quality": "1080p HEVC",
       "cloud_url": "https://new1.filesdl.in/cloud/mn7TXxtY6tbq9lP",
@@ -47319,22 +47308,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/LMZqlzeVLoUwjvn|720p HEVC|https://new1.filesdl.in/cloud/EXmuJGIoYJH6pOQ|720p HD|https://new1.filesdl.in/cloud/ABfpXmHScvFP8Hf|1080p HD|https://new1.filesdl.in/cloud/Ur6pfhk0UYH1E0T",
       "size": "2.32 GB",
       "size_gb": 2.32,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Inspector Rishi S01 (2024) South Hindi Dubbed Completed Web Series HEVC ESub [Part-01]",
-      "quality": "1080p HEVC",
-      "cloud_url": "https://new1.filesdl.in/cloud/w9nkWt4aaAwDogK",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2912.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/jmgkGpIUg9fX5HN|720p HEVC|https://new1.filesdl.in/cloud/rxSaVOLwc5MnVvX|1080p HEVC|https://new1.filesdl.in/cloud/w9nkWt4aaAwDogK",
-      "size": "2.83 GB",
-      "size_gb": 2.83,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -49108,22 +49081,6 @@
       ]
     },
     {
-      "title": "Hi Nanna (Hi Papa) (2023) (Hindi + Telugu) Dual Audio UnCut South Movie HD ESub",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/kq37sz4cGV",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2783.png?dl1",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/ahKjPOXN0W|720p HEVC|https://new1.filesdl.in/cloud/9vNP7p3Hdx|720p HD|https://new1.filesdl.in/cloud/EuoLWUhN3V|1080p HEVC 10bit|https://new1.filesdl.in/cloud/kq37sz4cGV|1080p HD|https://new1.filesdl.in/cloud/uHtQrWvy7h|1080p WEB-DL|https://new1.filesdl.in/cloud/saHCMijNSX|2160p HEVC|https://new1.filesdl.in/cloud/U5y9mZPRGV|2160p WEB-DL|https://new1.filesdl.in/cloud/kMrCR3mowV",
-      "size": "",
-      "size_gb": 0.0,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile"
-      ]
-    },
-    {
       "title": "Meter (2023) {Hindi + Telugu} Dual Audio UnCut Full Movie HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/faD8YjWdiAz0LQA",
@@ -50370,40 +50327,6 @@
       ]
     },
     {
-      "title": "Game of Thrones S4 (2014) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Part-01 (Ep.01-05)]",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/hQfuWKVxPj",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2703.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/xiIv9NJydzHQn5T|1080p HEVC 10bit|https://new1.filesdl.in/cloud/hQfuWKVxPj|1080p HD|https://new1.filesdl.in/cloud/Xe3PvOMQoV",
-      "size": "3.65 GB",
-      "size_gb": 3.65,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Game of Thrones S4 (2014) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Part-02 (Ep.06-10)]",
-      "quality": "1080p HEVC 10bit",
-      "cloud_url": "https://new1.filesdl.in/cloud/d9SBrnA8o7",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2703.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/Ivm7UjVVOG9WyS7|1080p HEVC 10bit|https://new1.filesdl.in/cloud/d9SBrnA8o7|1080p HD|https://new1.filesdl.in/cloud/S8mIylXnTe",
-      "size": "3.29 GB",
-      "size_gb": 3.29,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Game of Thrones S4 (2014) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Full Zip]",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/2hNCDKa7fw",
@@ -50411,6 +50334,22 @@
       "qualities": "720p HEVC|https://new1.filesdl.in/cloud/OwmENGdTY4|1080p HD|https://new1.filesdl.in/cloud/2hNCDKa7fw",
       "size": "",
       "size_gb": 0.0,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Game of Thrones S3 (2013) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Part-01 (Ep.01-05)]",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/U2FdZTrHiR",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2702.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/BGe446d846XE8Oo|720p HEVC|https://new1.filesdl.in/cloud/JMGh8fS2qo|1080p HEVC 10bit|https://new1.filesdl.in/cloud/U2FdZTrHiR|1080p HD|https://new1.filesdl.in/cloud/c0LVaopYNl",
+      "size": "3.40 GB",
+      "size_gb": 3.4,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -50437,6 +50376,38 @@
       ]
     },
     {
+      "title": "Game of Thrones S3 (2013) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Full Zip]",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/PlhXCAckn2",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2702.png",
+      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/57Pf8tg9Ru|1080p HD|https://new1.filesdl.in/cloud/PlhXCAckn2",
+      "size": "",
+      "size_gb": 0.0,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Game of Thrones S2 (2012) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Part-01 (Ep.01-05)]",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/U2FdZTrHiR",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2701.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/BGe446d846XE8Oo|720p HEVC|https://new1.filesdl.in/cloud/JMGh8fS2qo|1080p HEVC 10bit|https://new1.filesdl.in/cloud/U2FdZTrHiR|1080p HD|https://new1.filesdl.in/cloud/c0LVaopYNl",
+      "size": "3.40 GB",
+      "size_gb": 3.4,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Game of Thrones S2 (2012) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Part-02 (Ep.06-10)]",
       "quality": "1080p HEVC 10bit",
       "cloud_url": "https://new1.filesdl.in/cloud/hXWgTImVBe",
@@ -50448,6 +50419,22 @@
       "available_servers": [
         "FuckingFast",
         "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Game of Thrones S2 (2012) {Hindi +English} Dual Audio Completed Web Series HEVC BluRay ESub [Full Zip]",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/PlhXCAckn2",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2701.png",
+      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/57Pf8tg9Ru|1080p HD|https://new1.filesdl.in/cloud/PlhXCAckn2",
+      "size": "",
+      "size_gb": 0.0,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
         "GDFlix",
         "GoFile",
         "Drivenext"
@@ -50678,6 +50665,22 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/pafvf7STDvI6eyP|720p HEVC|https://new1.filesdl.in/cloud/qpexSTptpUqD0oI|720p HEVC 10bit|https://fastxyz.in/file.php?id=ODNjem1laHdnMmViZjNq|720p HD|https://new1.filesdl.in/cloud/DUXYFpRoyCoYyE5|1080p HEVC 10bit|https://fastxyz.in/file.php?id=czhzb2lsdmtsamZlNTI1|1080p HD|https://new1.filesdl.in/cloud/OgcaMqkiNh1LV9h|2160p HEVC|https://new1.filesdl.in/cloud/8F2UGm3MjJmT0qc|2160p UHD|https://fastxyz.in/file.php?id=NGloMmgxaDZ1bmpydW1p",
       "size": "3.36 GB",
       "size_gb": 3.36,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Breaking Bad S3 (2010) {Hindi + English} Dual Audio Completed BluRay HD ESub [Part-01 (Ep.01-06)]",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/M9pat7SuNbOgXIa",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2679.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/eqg0TeXzPOgsevP|720p HEVC|https://new1.filesdl.in/cloud/S72ixHVyY1Hu3Ux|1080p HEVC 10bit|https://new1.filesdl.in/cloud/M9pat7SuNbOgXIa",
+      "size": "3.68 GB",
+      "size_gb": 3.68,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -52037,22 +52040,6 @@
       ]
     },
     {
-      "title": "Satyaprem Ki Katha (2023) Bollywood Hindi Full Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/bVvuUikO0RI0X9P",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2563.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/WcGUp8dDSGw7Mks|720p HEVC|https://new1.filesdl.in/cloud/eM7SLnJblKpNlYu|720p HEVC 10bit|https://fastxyz.in/file.php?id=bWppYTk5Zm9rajl1Mmtl|720p HD|https://new1.filesdl.in/cloud/ibeIDdqiCXGjBjv|1080p HEVC 10bit|https://fastxyz.in/file.php?id=ZHZ4Y3VqNmhocnVyZHhp|1080p HD|https://new1.filesdl.in/cloud/bVvuUikO0RI0X9P|2160p HEVC|https://fastxyz.in/file.php?id=d3JveTh1dTNiZ2pobzdh",
-      "size": "2.70 GB",
-      "size_gb": 2.7,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Guardians of the Galaxy Vol. 3 (2023) {Hindi + English} Dual Audio MCU BluRay HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/p0xI3i2G073evJG",
@@ -53249,22 +53236,6 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/AAityJMIiTZPEIM|720p HEVC|https://new1.filesdl.in/cloud/beX1lcvi6K38oVT|720p HD|https://new1.filesdl.in/cloud/AQuujHXLmeAmWCT|1080p HD|https://new1.filesdl.in/cloud/HfCcvCqWj3g1tYG|2160p HD|https://new1.filesdl.in/cloud/AKTjH8LKqd7JH7w",
       "size": "3.97 GB",
       "size_gb": 3.97,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "Drivenext"
-      ]
-    },
-    {
-      "title": "Avengers Infinity War (2018) MCU {Hindi + English} BluRay Dual Audio Full Movie HD ESub",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/gtbRoFuDnf5efwt",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2353.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/EC7p21vcDXTuXiI|720p HEVC|https://new1.filesdl.in/cloud/z1LHHOA3dIcCoCX|720p HD|https://new1.filesdl.in/cloud/5q8sJuT5Z8YxmPH|1080p HD|https://new1.filesdl.in/cloud/gtbRoFuDnf5efwt|2160p HD|https://new1.filesdl.in/cloud/bnDvuDgFg5xIVNH",
-      "size": "2.88 GB",
-      "size_gb": 2.88,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -54879,6 +54850,23 @@
       "available_servers": []
     },
     {
+      "title": "Black Panther - Wakanda Forever (2022) (Hindi + English) Dual Audio MCU Hollywood Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/xXc015zwdp",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2206.png?dl1",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/PpNRUeF5xh|720p HEVC|https://new1.filesdl.in/cloud/DnIlC0v3wo|720p HD|https://new1.filesdl.in/cloud/oQXISn9tyL|1080p HD|https://new1.filesdl.in/cloud/xXc015zwdp|2160p HEVC|https://new1.filesdl.in/cloud/MiSBAoFdJ5",
+      "size": "3.40 GB",
+      "size_gb": 3.4,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Yugi (2023) South Hindi (HQ Dubbed) Full Movie HD",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/oldmf/WDyb5yNIpd",
@@ -55070,6 +55058,22 @@
         "Pixeldrain",
         "GDFlix",
         "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Sita Ramam (2022) {Hindi + Telugu} Dual Audio UnCut Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/6rp0CBfbDrVysek",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_2122.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/aCyPNHADOqEHysu|720p HEVC|https://new1.filesdl.in/cloud/vfFZRolqYF5cmA5|720p HD|https://new1.filesdl.in/cloud/EK7BPkm4bqlmDdh|1080p HD|https://new1.filesdl.in/cloud/6rp0CBfbDrVysek|2160p HEVC|https://new1.filesdl.in/cloud/G67fUXuyYWRobwT",
+      "size": "3.07 GB",
+      "size_gb": 3.07,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
         "Drivenext"
       ]
     },
@@ -56020,6 +56024,22 @@
       ]
     },
     {
+      "title": "Venom (2018) (Hindi + English) Dual Audio MCU Movie BluRay HD ESub",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/vzCdhZVTD9",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_1555.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/1RG8nrDOVZH2hw6|720p HEVC|https://new1.filesdl.in/cloud/b9Sogxp3zPuNiF5|720p HEVC 10bit|https://new1.filesdl.in/cloud/u4LlQ7Xj0a|720p HD|https://new1.filesdl.in/cloud/CDDyPadzyVwYZqz|1080p HEVC 10bit|https://new1.filesdl.in/cloud/vzCdhZVTD9|1080p HD|https://new1.filesdl.in/cloud/shPHcDuGJ32ZBSU|2160p HEVC|https://new1.filesdl.in/cloud/krCOYRgIsJsGPmG",
+      "size": "2.05 GB",
+      "size_gb": 2.05,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "21 Bridges (2019) (Hindi + English) Dual Audio Hollywood Movie BluRay HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/zHtyZqXN6W",
@@ -56444,6 +56464,22 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/nsaiF61R7Hvkm9V|720p HEVC 10bit|https://new1.filesdl.in/cloud/eTjPNoEVIoTl2t0|1080p HEVC 10bit|https://new1.filesdl.in/cloud/D4SRhLug4q5OPm7",
       "size": "2.37 GB",
       "size_gb": 2.37,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Money Heist S01 (2017) {Hindi + English} Dual Audio Completed Web Series HEVC ESub [Part-01]",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/8hi2I5gAzJO0YmL",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_1248.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/rSWE9WSuMLXemN0|720p HEVC 10bit|https://new1.filesdl.in/cloud/U4qXXabgPvlMkOi|1080p HEVC 10bit|https://new1.filesdl.in/cloud/8hi2I5gAzJO0YmL",
+      "size": "3.49 GB",
+      "size_gb": 3.49,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -56964,6 +57000,23 @@
       ]
     },
     {
+      "title": "Deadpool (2016) {Hindi + English} Dual Audio Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/iSRf1ftCWVzVBrX",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_712.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/v5UXFbn74UL0kTm|720p HEVC|https://new1.filesdl.in/cloud/D1Y21tgbLK5yvAT|720p HD|https://new1.filesdl.in/cloud/x0QB444pr8qJHnI|1080p HD|https://new1.filesdl.in/cloud/iSRf1ftCWVzVBrX|2160p HD|https://new1.filesdl.in/cloud/sJdb54qljdJUyHl",
+      "size": "2.85 GB",
+      "size_gb": 2.85,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Lucy (2014) Hollywood Hindi Dubbed {Hindi + English} Full Movie BluRay HD ESub",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/YcLXfu97N1p7xxW",
@@ -57147,6 +57200,22 @@
       ]
     },
     {
+      "title": "Ant-Man (2015) (Hindi + English) Dual Audio MCU Movie BluRay HD ESub",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/5P2kXd4QKi",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_148.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/DcLz9YXodRhHGh2|720p HEVC 10bit|https://new1.filesdl.in/cloud/7xTwivD6rj|720p HD|https://new1.filesdl.in/cloud/WeDUNEQn3evhHYk|1080p HEVC 10bit|https://new1.filesdl.in/cloud/5P2kXd4QKi|1080p HD|https://new1.filesdl.in/cloud/9WY9oCIeInsKm55|2160p HEVC|https://new1.filesdl.in/cloud/gzEcU9xgYv1ryVO",
+      "size": "3.04 GB",
+      "size_gb": 3.04,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
       "title": "Guardians of the Galaxy (2014) (Hindi + English) Dual Audio MCU Movie BluRay HD ESub",
       "quality": "1080p HEVC 10bit",
       "cloud_url": "https://new1.filesdl.in/cloud/sZhx0uaHqD",
@@ -57202,6 +57271,22 @@
       "qualities": "480p HEVC|https://new1.filesdl.in/cloud/a4qZut7qz0Dh5DN|720p HEVC 10bit|https://new1.filesdl.in/cloud/sZXiWa5HBJ|720p HD|https://new1.filesdl.in/cloud/DJeEmRXzou9wdK1|1080p HEVC 10bit|https://new1.filesdl.in/cloud/cNd2ROnaMx|1080p HD|https://new1.filesdl.in/cloud/g2MQ8IHOIaACxNA|2160p HEVC|https://new1.filesdl.in/cloud/wHGUDEgIGp7S5FS",
       "size": "2.05 GB",
       "size_gb": 2.05,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Thor (2011) {Hindi + English} Dual Audio MCU Movie BluRay HD ESub",
+      "quality": "1080p HEVC 10bit",
+      "cloud_url": "https://new1.filesdl.in/cloud/4tMXOPNL7o",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_141.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/y1EZLLamiNiUWNM|720p HEVC 10bit|https://new1.filesdl.in/cloud/IAT8MoPdgW|720p HD|https://new1.filesdl.in/cloud/PB7tp6cAK9idPmq|1080p HEVC 10bit|https://new1.filesdl.in/cloud/4tMXOPNL7o|1080p HD|https://new1.filesdl.in/cloud/dX653P8P916AsPZ|2160p HEVC|https://new1.filesdl.in/cloud/VxP7T4uGddUus6Q",
+      "size": "2.15 GB",
+      "size_gb": 2.15,
       "status": "missing_fsl",
       "available_servers": [
         "FuckingFast",
@@ -57353,6 +57438,23 @@
         "FuckingFast",
         "Pixeldrain",
         "GDFlix",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "Iron Man (2008) (Hindi + English) Dual Audio MCU Movie BluRay HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/NFtuQolmHd3xgkv",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_17.png",
+      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/yFhXMOCXS49z7Xi|720p HD|https://new1.filesdl.in/cloud/YCxp6BjxwxBOyhb|1080p HD|https://new1.filesdl.in/cloud/NFtuQolmHd3xgkv|2160p HEVC|https://new1.filesdl.in/cloud/7Ofqwjtro0Hjh19",
+      "size": "2.55 GB",
+      "size_gb": 2.55,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
+        "GDFlix",
+        "GoFile",
         "Drivenext"
       ]
     },
@@ -58245,23 +58347,6 @@
       "available_servers": []
     },
     {
-      "title": "O Saathi Re S01 (2026) Hindi Completed Web Series HEVC ESub [Main]",
-      "quality": "1080p HD",
-      "cloud_url": "https://new1.filesdl.in/cloud/EKtC0gmohS",
-      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6143.png",
-      "qualities": "480p HEVC|https://new1.filesdl.in/cloud/dMQkU4tsJt|720p HEVC|https://new1.filesdl.in/cloud/s07cb542yj|1080p HD|https://new1.filesdl.in/cloud/EKtC0gmohS",
-      "size": "4.23 GB",
-      "size_gb": 4.23,
-      "status": "missing_fsl",
-      "available_servers": [
-        "FuckingFast",
-        "Pixeldrain",
-        "GDFlix",
-        "GoFile",
-        "Drivenext"
-      ]
-    },
-    {
       "title": "Chaalchitra - The Sacred Frame S01 (2026) Hindi Completed Web Series HEVC ESub [Main]",
       "quality": "1080p HD",
       "cloud_url": "https://new1.filesdl.in/cloud/uhWtBQ6b1u",
@@ -58471,6 +58556,23 @@
         "FuckingFast",
         "Pixeldrain",
         "10Gbps",
+        "GDFlix",
+        "GoFile",
+        "Drivenext"
+      ]
+    },
+    {
+      "title": "The Vvaan (2026) Bollywood Hindi Movie HD ESub",
+      "quality": "1080p HD",
+      "cloud_url": "https://new1.filesdl.in/cloud/vyNGRaJQfN",
+      "logo": "https://webp.iwebp.store/webp/280-380-3x-img.iwebp.store/images/imagecloud/poster_6041.png",
+      "qualities": "720p HEVC|https://new1.filesdl.in/cloud/am1ROKYl09|1080p HD|https://new1.filesdl.in/cloud/vyNGRaJQfN|1080p WEB-DL|https://new1.filesdl.in/cloud/yM1TpkogzF|2160p HEVC|https://new1.filesdl.in/cloud/ZtbTAXZzUj",
+      "size": "2.65 GB",
+      "size_gb": 2.65,
+      "status": "missing_fsl",
+      "available_servers": [
+        "FuckingFast",
+        "Pixeldrain",
         "GDFlix",
         "GoFile",
         "Drivenext"
